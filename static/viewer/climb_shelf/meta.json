@@ -1,0 +1,36 @@
+{
+ "case": "climb_shelf",
+ "title": "Climb the bookcase",
+ "prompt": "A man climbs onto the lower shelves of the bookcase and reaches up for the storage box from the top shelf",
+ "frames": 77,
+ "fps": 15.0,
+ "n_verts": 10475,
+ "qmin": [
+  8.331197738647461,
+  5.265497207641602,
+  0.0664064884185791
+ ],
+ "qscale": [
+  1.539541881356854e-05,
+  1.1805494068539701e-05,
+  3.54238145519048e-05
+ ],
+ "camera": {
+  "position": [
+   6.772,
+   3.8556,
+   1.9
+  ],
+  "target": [
+   8.6441,
+   5.3766,
+   1.2429
+  ],
+  "fov": 58.71550708558255
+ },
+ "synthetic": false,
+ "scene_faces": 1239449,
+ "scene_colors": true,
+ "textured": false,
+ "delta": true
+}

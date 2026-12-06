@@ -1,0 +1,36 @@
+{
+ "case": "gym_bike_h1",
+ "title": "Gym recumbent bike h1 (synthetic)",
+ "prompt": "Walk to the recumbent exercise bike, sit down on its seat, put both feet on the pedals, grip the handlebar and pedal.",
+ "frames": 77,
+ "fps": 15.0,
+ "n_verts": 10475,
+ "qmin": [
+  -1.034487009048462,
+  0.5661555528640747,
+  -0.025419652462005615
+ ],
+ "qscale": [
+  2.4648876205901615e-05,
+  1.6398897059843875e-05,
+  2.621937164803967e-05
+ ],
+ "camera": {
+  "position": [
+   -0.6074998378753662,
+   -0.3575005531311035,
+   1.899999976158142
+  ],
+  "target": [
+   -0.0024979785084724426,
+   1.7034055888652802,
+   0.6206880509853363
+  ],
+  "fov": 68.03869997965292
+ },
+ "synthetic": true,
+ "scene_faces": null,
+ "scene_colors": true,
+ "textured": true,
+ "delta": true
+}

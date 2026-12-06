@@ -1,0 +1,36 @@
+{
+ "case": "roman_chair_h0",
+ "title": "Ab bench sit-ups",
+ "prompt": "A man does sit-ups on the ab bench",
+ "frames": 77,
+ "fps": 15.0,
+ "n_verts": 10475,
+ "qmin": [
+  1.829725980758667,
+  0.8603670597076416,
+  0.0864877700805664
+ ],
+ "qscale": [
+  1.6741010767873377e-05,
+  2.4634102373966016e-05,
+  2.563379348430317e-05
+ ],
+ "camera": {
+  "position": [
+   4.3175,
+   0.2499,
+   1.55
+  ],
+  "target": [
+   2.3606,
+   1.6681,
+   0.9104
+  ],
+  "fov": 51.48141671246567
+ },
+ "synthetic": false,
+ "scene_faces": 602568,
+ "scene_colors": true,
+ "textured": false,
+ "delta": true
+}

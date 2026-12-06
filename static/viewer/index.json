@@ -1,0 +1,110 @@
+[
+ {
+  "case": "treadmill",
+  "title": "Treadmill",
+  "prompt": "A man comes to the treadmill, presses the start button on the console, and begins running",
+  "synthetic": false
+ },
+ {
+  "case": "climb_shelf",
+  "title": "Climb the bookcase",
+  "prompt": "A man climbs onto the lower shelves of the bookcase and reaches up for the storage box from the top shelf",
+  "synthetic": false
+ },
+ {
+  "case": "pull_up",
+  "title": "Pull-up",
+  "prompt": "A man does a pull-up on the bar",
+  "synthetic": false
+ },
+ {
+  "case": "roman_chair_h0",
+  "title": "Ab bench sit-ups",
+  "prompt": "A man does sit-ups on the ab bench",
+  "synthetic": false
+ },
+ {
+  "case": "bunkbed_h0",
+  "title": "Climb the bunk bed",
+  "prompt": "A man climbs up to the bunk bed",
+  "synthetic": false
+ },
+ {
+  "case": "bathtub_h2",
+  "title": "Step into the bathtub",
+  "prompt": "A man steps over the rim into the bathtub, sits down and lies back",
+  "synthetic": false
+ },
+ {
+  "case": "office_ladder_h0",
+  "title": "Office ladder",
+  "prompt": "A man climbs the steel ladder against the wall step by step to the top and reaches up",
+  "synthetic": false
+ },
+ {
+  "case": "sofa_h0",
+  "title": "Sofa, legs up",
+  "prompt": "A man sits down on the sofa, then lifts both legs onto the table and relaxes.",
+  "synthetic": false
+ },
+ {
+  "case": "tall_ladder_h0",
+  "title": "Tall ladder",
+  "prompt": "A man climbs the tall ladder to the top and touches the ceiling",
+  "synthetic": false
+ },
+ {
+  "case": "beanbag_h0",
+  "title": "Beanbag",
+  "prompt": "A man walks to the beanbag, turns around and drops backwards into it",
+  "synthetic": false
+ },
+ {
+  "case": "bike_h0",
+  "title": "Exercise bike",
+  "prompt": "A man gets on the exercise bike and does exercise",
+  "synthetic": false
+ },
+ {
+  "case": "washing_hand_h0",
+  "title": "Washing hands",
+  "prompt": "A man washes his hands at the sink",
+  "synthetic": false
+ },
+ {
+  "case": "play_drums_h0",
+  "title": "Drums",
+  "prompt": "A man sits down at the electric drum kit and plays, hitting the pads with both sticks and pressing the pedals with his feet",
+  "synthetic": false
+ },
+ {
+  "case": "pool_shot_hall_h2",
+  "title": "Pool shot",
+  "prompt": "A man leans over the pool table and takes a shot",
+  "synthetic": false
+ },
+ {
+  "case": "jeep",
+  "title": "WW2 jeep (synthetic)",
+  "prompt": "Climb into the jeep through the open door cutout on the driver's side, sit down in the driver's seat, put both hands on the steering wheel and drive.",
+  "synthetic": true
+ },
+ {
+  "case": "bangkok",
+  "title": "Bangkok tricycle (synthetic)",
+  "prompt": "Climb onto the canopied tricycle parked by the curb and sit down on its passenger seat.",
+  "synthetic": true
+ },
+ {
+  "case": "gym_bike_h0",
+  "title": "Gym recumbent bike (synthetic)",
+  "prompt": "Walk to the recumbent exercise bike, sit down on its seat, put both feet on the pedals, grip the handlebar and pedal.",
+  "synthetic": true
+ },
+ {
+  "case": "gym_bike_h1",
+  "title": "Gym recumbent bike h1 (synthetic)",
+  "prompt": "Walk to the recumbent exercise bike, sit down on its seat, put both feet on the pedals, grip the handlebar and pedal.",
+  "synthetic": true
+ }
+]

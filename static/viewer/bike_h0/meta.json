@@ -1,0 +1,36 @@
+{
+ "case": "bike_h0",
+ "title": "Exercise bike",
+ "prompt": "A man gets on the exercise bike and does exercise",
+ "frames": 77,
+ "fps": 15.0,
+ "n_verts": 10475,
+ "qmin": [
+  0.3921523690223694,
+  2.9896984100341797,
+  0.10590922832489014
+ ],
+ "qscale": [
+  1.8495085896574892e-05,
+  2.1976331481710076e-05,
+  2.7682577638188377e-05
+ ],
+ "camera": {
+  "position": [
+   3.8623,
+   4.7805,
+   1.2
+  ],
+  "target": [
+   1.5073,
+   3.956,
+   1.044
+  ],
+  "fov": 51.48141671246567
+ },
+ "synthetic": false,
+ "scene_faces": 1018155,
+ "scene_colors": true,
+ "textured": false,
+ "delta": true
+}

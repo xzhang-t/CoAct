@@ -1,0 +1,36 @@
+{
+ "case": "jeep",
+ "title": "WW2 jeep (synthetic)",
+ "prompt": "Climb into the jeep through the open door cutout on the driver's side, sit down in the driver's seat, put both hands on the steering wheel and drive.",
+ "frames": 77,
+ "fps": 15.0,
+ "n_verts": 10475,
+ "qmin": [
+  -11.069745063781738,
+  -6.164322853088379,
+  -0.4633200168609619
+ ],
+ "qscale": [
+  2.5018412998178974e-05,
+  1.9818518921965733e-05,
+  2.6658190108719282e-05
+ ],
+ "camera": {
+  "position": [
+   -11.98813533782959,
+   -5.509759902954102,
+   1.5499999523162842
+  ],
+  "target": [
+   -9.88006940484047,
+   -5.509759995100596,
+   0.20610341429710388
+  ],
+  "fov": 68.03869997965292
+ },
+ "synthetic": true,
+ "scene_faces": null,
+ "scene_colors": true,
+ "textured": true,
+ "delta": true
+}

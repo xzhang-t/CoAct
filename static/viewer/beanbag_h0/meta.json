@@ -1,0 +1,36 @@
+{
+ "case": "beanbag_h0",
+ "title": "Beanbag",
+ "prompt": "A man walks to the beanbag, turns around and drops backwards into it",
+ "frames": 77,
+ "fps": 15.0,
+ "n_verts": 10475,
+ "qmin": [
+  1.2725284099578857,
+  2.6470284461975098,
+  0.12209886312484741
+ ],
+ "qscale": [
+  2.6153809812967665e-05,
+  3.740340980584733e-05,
+  2.707290514081251e-05
+ ],
+ "camera": {
+  "position": [
+   1.0,
+   1.7499,
+   1.9
+  ],
+  "target": [
+   2.2869,
+   3.6041,
+   0.8249
+  ],
+  "fov": 58.71550708558255
+ },
+ "synthetic": false,
+ "scene_faces": 804917,
+ "scene_colors": true,
+ "textured": false,
+ "delta": true
+}

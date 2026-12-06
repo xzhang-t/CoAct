@@ -1,0 +1,36 @@
+{
+ "case": "bangkok",
+ "title": "Bangkok tricycle (synthetic)",
+ "prompt": "Climb onto the canopied tricycle parked by the curb and sit down on its passenger seat.",
+ "frames": 77,
+ "fps": 15.0,
+ "n_verts": 10475,
+ "qmin": [
+  13.167695999145508,
+  -2.451723575592041,
+  -0.28319650888442993
+ ],
+ "qscale": [
+  1.9490857084747404e-05,
+  3.5173910873709247e-05,
+  2.9615875973831862e-05
+ ],
+ "camera": {
+  "position": [
+   11.477425575256348,
+   -2.3254008293151855,
+   1.2000000476837158
+  ],
+  "target": [
+   13.720525830984116,
+   -1.3284668773412704,
+   0.7260550931096077
+  ],
+  "fov": 51.48141671246567
+ },
+ "synthetic": true,
+ "scene_faces": null,
+ "scene_colors": true,
+ "textured": true,
+ "delta": true
+}

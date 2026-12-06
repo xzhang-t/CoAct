@@ -1,0 +1,36 @@
+{
+ "case": "play_drums_h0",
+ "title": "Drums",
+ "prompt": "A man sits down at the electric drum kit and plays, hitting the pads with both sticks and pressing the pedals with his feet",
+ "frames": 77,
+ "fps": 15.0,
+ "n_verts": 10475,
+ "qmin": [
+  1.6251201629638672,
+  0.7105951309204102,
+  0.009818196296691895
+ ],
+ "qscale": [
+  1.4778775948798284e-05,
+  1.6920037523959763e-05,
+  3.044564073206857e-05
+ ],
+ "camera": {
+  "position": [
+   0.8701,
+   2.5498,
+   1.9591
+  ],
+  "target": [
+   3.0154,
+   -0.0389,
+   0.4141
+  ],
+  "fov": 109.62250791332289
+ },
+ "synthetic": false,
+ "scene_faces": 614270,
+ "scene_colors": true,
+ "textured": false,
+ "delta": true
+}

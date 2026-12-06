@@ -1,0 +1,36 @@
+{
+ "case": "sofa_h0",
+ "title": "Sofa, legs up",
+ "prompt": "A man sits down on the sofa, then lifts both legs onto the table and relaxes.",
+ "frames": 77,
+ "fps": 15.0,
+ "n_verts": 10475,
+ "qmin": [
+  2.1448328495025635,
+  2.6435420513153076,
+  0.08233356475830078
+ ],
+ "qscale": [
+  2.1962583559798077e-05,
+  2.4361088435398415e-05,
+  2.781129296636209e-05
+ ],
+ "camera": {
+  "position": [
+   4.5276,
+   3.5034,
+   1.9
+  ],
+  "target": [
+   2.773,
+   3.1153,
+   0.1619
+  ],
+  "fov": 85.76355162942131
+ },
+ "synthetic": false,
+ "scene_faces": 576336,
+ "scene_colors": true,
+ "textured": false,
+ "delta": true
+}

@@ -1,0 +1,36 @@
+{
+ "case": "tall_ladder_h0",
+ "title": "Tall ladder",
+ "prompt": "A man climbs the tall ladder to the top and touches the ceiling",
+ "frames": 77,
+ "fps": 15.0,
+ "n_verts": 10475,
+ "qmin": [
+  9.296690940856934,
+  0.7944002151489258,
+  0.053536415100097656
+ ],
+ "qscale": [
+  1.551467357785441e-05,
+  1.2858412446803413e-05,
+  4.226727833156474e-05
+ ],
+ "camera": {
+  "position": [
+   7.7793,
+   4.0847,
+   1.2
+  ],
+  "target": [
+   9.2283,
+   2.0476,
+   1.2196
+  ],
+  "fov": 58.71550708558255
+ },
+ "synthetic": false,
+ "scene_faces": 595728,
+ "scene_colors": true,
+ "textured": false,
+ "delta": true
+}

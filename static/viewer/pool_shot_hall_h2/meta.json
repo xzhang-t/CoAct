@@ -1,0 +1,36 @@
+{
+ "case": "pool_shot_hall_h2",
+ "title": "Pool shot",
+ "prompt": "A man leans over the pool table and takes a shot",
+ "frames": 77,
+ "fps": 15.0,
+ "n_verts": 10475,
+ "qmin": [
+  3.3390610218048096,
+  3.8927688598632812,
+  0.052260756492614746
+ ],
+ "qscale": [
+  2.187326936109457e-05,
+  2.7137626602780074e-05,
+  2.7862819479196332e-05
+ ],
+ "camera": {
+  "position": [
+   6.0075,
+   4.0012,
+   1.2
+  ],
+  "target": [
+   3.7001,
+   4.9152,
+   0.8989
+  ],
+  "fov": 51.48141671246567
+ },
+ "synthetic": false,
+ "scene_faces": 368030,
+ "scene_colors": true,
+ "textured": false,
+ "delta": true
+}

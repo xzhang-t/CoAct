@@ -1,0 +1,36 @@
+{
+ "case": "pull_up",
+ "title": "Pull-up",
+ "prompt": "A man does a pull-up on the bar",
+ "frames": 77,
+ "fps": 15.0,
+ "n_verts": 10475,
+ "qmin": [
+  2.459369659423828,
+  0.37080323696136475,
+  0.09481000900268555
+ ],
+ "qscale": [
+  1.4327059034258127e-05,
+  2.9118180464138277e-05,
+  3.629967977758497e-05
+ ],
+ "camera": {
+  "position": [
+   2.7863,
+   3.2637,
+   1.9
+  ],
+  "target": [
+   2.761,
+   1.0478,
+   0.7428
+  ],
+  "fov": 79.86926855511977
+ },
+ "synthetic": false,
+ "scene_faces": 638147,
+ "scene_colors": true,
+ "textured": false,
+ "delta": true
+}

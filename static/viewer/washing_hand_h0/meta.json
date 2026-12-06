@@ -1,0 +1,36 @@
+{
+ "case": "washing_hand_h0",
+ "title": "Washing hands",
+ "prompt": "A man washes his hands at the sink",
+ "frames": 77,
+ "fps": 15.0,
+ "n_verts": 10475,
+ "qmin": [
+  1.001047968864441,
+  0.5815921425819397,
+  0.03851580619812012
+ ],
+ "qscale": [
+  1.2499320291681215e-05,
+  1.897639776871074e-05,
+  2.6975443688570522e-05
+ ],
+ "camera": {
+  "position": [
+   2.7584,
+   1.3767,
+   1.55
+  ],
+  "target": [
+   0.3896,
+   1.1027,
+   0.7993
+  ],
+  "fov": 80.31199924983865
+ },
+ "synthetic": false,
+ "scene_faces": 572186,
+ "scene_colors": true,
+ "textured": false,
+ "delta": true
+}

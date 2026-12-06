@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CoAct: Contact-Grounded Human-Scene Interaction Synthesis with Agent Guidance">
+  <title>CoAct: Contact-Grounded Human-Scene Interaction Synthesis with Agent Guidance</title>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:wght@400;500&family=Castoro&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.4/css/academicons.min.css">
+  <link rel="stylesheet" href="static/css/index.css?v=2">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+                   "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+  </script>
+</head>
+<body>
+
+<!-- ===================== Title ===================== -->
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop has-text-centered">
+      <h1 class="title is-1 publication-title"><span class="coact">CoAct</span>: Contact-Grounded Human-Scene Interaction Synthesis with Agent Guidance</h1>
+      <div class="is-size-5 publication-authors">
+        <span class="author-block">Xinyi Zhang<sup>1</sup>,</span>
+        <span class="author-block">Lei Li<sup>2</sup>,</span>
+        <span class="author-block">Angela Dai<sup>1</sup></span>
+      </div>
+      <div class="is-size-5 publication-authors">
+        <span class="author-block"><sup>1</sup>Technical University of Munich</span>
+        <span class="author-block"><sup>2</sup>University of Virginia</span>
+      </div>
+      <div class="publication-links">
+        <span class="link-block"><a href="#" class="external-link button is-normal is-rounded is-dark"><span class="icon"><i class="fas fa-file-pdf"></i></span><span>Paper</span></a></span>
+        <span class="link-block"><a href="#" class="external-link button is-normal is-rounded is-dark"><span class="icon"><i class="ai ai-arxiv"></i></span><span>arXiv</span></a></span>
+        <span class="link-block"><a href="#video" class="button is-normal is-rounded is-dark"><span class="icon"><i class="fab fa-youtube"></i></span><span>Video</span></a></span>
+        <span class="link-block"><a class="button is-normal is-rounded is-dark is-static-soon" title="Coming soon"><span class="icon"><i class="fab fa-github"></i></span><span>Code (coming soon)</span></a></span>
+        <span class="link-block"><a href="#bibtex" class="button is-normal is-rounded is-dark"><span class="icon"><i class="fas fa-quote-right"></i></span><span>BibTeX</span></a></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Teaser ===================== -->
+<section class="hero teaser">
+  <div class="container teaser-wide">
+    <div class="hero-body">
+      <img src="static/images/teaser.jpg" alt="CoAct teaser" class="teaser-img">
+      <h2 class="subtitle has-text-centered">
+        <span class="coact">CoAct</span> synthesizes 4D human-scene interactions in real 3D scans from a text prompt, through explicit, revisable 3D contact plans.
+      </h2>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Abstract ===================== -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>Human–scene interaction synthesis involves both higher-level semantic action planning while also coordinating finer-grained body motion within the 3D scene. We present CoAct, an agent-guided approach that couples high-level interaction planning with geometric motion refinement through explicit, revisable 3D contact plans. An agent uses action semantics and scene context to propose initial 3D contact plans, which translate interaction strategy into spatio-temporal constraints between relevant body parts and target scene locations. To realize these plans with more realistic motion, we use a video model prior to provide natural motion from which we can revise the contact plan. The revised contact plan then guides the optimization of the human motion, improving geometric consistency with the 3D scene while preserving the generated movements.</p>
+          <p>Experiments across diverse real-world 3D scenes demonstrate that our approach significantly outperforms existing baselines in semantic alignment and motion naturalness, supporting complex, multi-stage interactions beyond predefined action categories. In our user study, CoAct receives over 94% of pairwise preferences across text following, physical plausibility, and overall motion quality.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Video ===================== -->
+<section class="section" id="video">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Video</h2>
+    <div class="publication-video">
+      <video controls preload="metadata" poster="static/images/video_poster.jpg">
+        <source src="static/videos/supp_video.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Method ===================== -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Method</h2>
+    <img src="static/images/pipeline.jpg" alt="CoAct pipeline" class="method-img">
+    <div class="content has-text-justified">
+      <p>Given a scene and an action description, a planning agent first constructs 3D contact plans that specify where, how, and when the body interacts with the scene. A motion author turns a plan into a motion draft, and agent-directed optimization refines its keyframes under contact and collision constraints with pose priors. The refined keyframes condition a pretrained video model; the planning agent revises the contact plan from the generated video and the recovered motion, and the revised plan guides keyframe optimization and full-sequence refinement of the final motion.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Results (video / 3D) ===================== -->
+<section class="section" id="results">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Results</h2>
+    <p class="has-text-centered results-hint">Pick an interaction, then switch between the rendered <b>video</b> and an interactive <b>3D view</b> (drag to orbit, scroll to zoom). The 3D view shows the scene around the person.</p>
+    <div class="case-chips" id="case-chips"></div>
+    <div class="result-panel">
+      <div class="result-top">
+        <div class="result-title"><span id="r-title"></span><span id="r-tag" class="tag is-light is-small"></span></div>
+        <div class="buttons has-addons mode-toggle">
+          <button class="button is-small is-selected" id="mode-video"><span class="icon is-small"><i class="fas fa-film"></i></span><span>Video</span></button>
+          <button class="button is-small" id="mode-3d"><span class="icon is-small"><i class="fas fa-cube"></i></span><span>3D</span></button>
+        </div>
+      </div>
+      <div class="result-stage">
+        <video id="r-video" muted loop playsinline autoplay preload="auto"></video>
+        <div id="r-3d" class="viewer3d" hidden>
+          <canvas id="r-canvas"></canvas>
+          <div class="viewer-loading" id="r-loading">Loading 3D…</div>
+        </div>
+      </div>
+      <div class="viewer-bar" id="r-bar" hidden>
+        <button class="button is-small" id="v-play" title="Play / pause (space)"><span class="icon"><i class="fas fa-pause"></i></span></button>
+        <input type="range" id="v-seek" min="0" max="1000" value="0" step="1" aria-label="Frame">
+        <span class="v-time" id="v-time">0.0 s</span>
+        <button class="button is-small" id="v-reset" title="Reset camera to the video view"><span class="icon"><i class="fas fa-video"></i></span><span>View</span></button>
+      </div>
+      <p class="result-prompt" id="r-prompt"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Baselines ===================== -->
+<section class="section">
+  <div class="container wide">
+    <h2 class="title is-3 has-text-centered">Comparison to Baselines</h2>
+    <div class="content has-text-centered"><p>The same scene, prompt and camera for every method. <a class="cmp-replay" href="#" onclick="document.querySelectorAll('.cmp-row video').forEach(v=>{v.currentTime=0;v.play();});return false;">Replay all</a></p></div>
+    <p class="cmp-cap">“A man walks to the beanbag, turns around and drops backwards into it”</p>
+    <div class="cmp-row" data-group="beanbag">
+        <div class="cmp-cell"><div class="cmp-label">TRUMANS</div>
+          <video src="static/videos/cmp_beanbag_trumans.mp4?v=2" poster="static/videos/cmp_beanbag_trumans.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video></div>
+        <div class="cmp-cell"><div class="cmp-label">LINGO</div>
+          <video src="static/videos/cmp_beanbag_lingo.mp4?v=2" poster="static/videos/cmp_beanbag_lingo.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video></div>
+        <div class="cmp-cell"><div class="cmp-label">ReMoGen</div>
+          <video src="static/videos/cmp_beanbag_remogen.mp4?v=2" poster="static/videos/cmp_beanbag_remogen.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video></div>
+        <div class="cmp-cell"><div class="cmp-label">Agent-Only (Opus 5.5)</div>
+          <video src="static/videos/cmp_beanbag_agent_only.mp4?v=2" poster="static/videos/cmp_beanbag_agent_only.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video></div>
+        <div class="cmp-cell is-ours"><div class="cmp-label">CoAct (Ours)</div>
+          <video src="static/videos/cmp_beanbag_ours.mp4?v=2" poster="static/videos/cmp_beanbag_ours.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video></div>
+    </div>
+    <p class="cmp-cap">“A man gets on the exercise bike and does exercise”</p>
+    <div class="cmp-row" data-group="bike">
+        <div class="cmp-cell"><div class="cmp-label">TRUMANS</div>
+          <video src="static/videos/cmp_bike_trumans.mp4?v=2" poster="static/videos/cmp_bike_trumans.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video></div>
+        <div class="cmp-cell"><div class="cmp-label">LINGO</div>
+          <video src="static/videos/cmp_bike_lingo.mp4?v=2" poster="static/videos/cmp_bike_lingo.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video></div>
+        <div class="cmp-cell"><div class="cmp-label">ReMoGen</div>
+          <video src="static/videos/cmp_bike_remogen.mp4?v=2" poster="static/videos/cmp_bike_remogen.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video></div>
+        <div class="cmp-cell"><div class="cmp-label">Agent-Only (Opus 5.5)</div>
+          <video src="static/videos/cmp_bike_agent_only.mp4?v=2" poster="static/videos/cmp_bike_agent_only.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video></div>
+        <div class="cmp-cell is-ours"><div class="cmp-label">CoAct (Ours)</div>
+          <video src="static/videos/cmp_bike_ours.mp4?v=2" poster="static/videos/cmp_bike_ours.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video></div>
+    </div>
+    <p class="cmp-cap">“A man steps over the rim into the bathtub, sits down and lies back”</p>
+    <div class="cmp-row" data-group="bathtub">
+        <div class="cmp-cell"><div class="cmp-label">TRUMANS</div>
+          <video src="static/videos/cmp_bathtub_trumans.mp4?v=2" poster="static/videos/cmp_bathtub_trumans.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video></div>
+        <div class="cmp-cell"><div class="cmp-label">LINGO</div>
+          <video src="static/videos/cmp_bathtub_lingo.mp4?v=2" poster="static/videos/cmp_bathtub_lingo.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video></div>
+        <div class="cmp-cell"><div class="cmp-label">ReMoGen</div>
+          <video src="static/videos/cmp_bathtub_remogen.mp4?v=2" poster="static/videos/cmp_bathtub_remogen.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video></div>
+        <div class="cmp-cell"><div class="cmp-label">Agent-Only (Opus 5.5)</div>
+          <video src="static/videos/cmp_bathtub_agent_only.mp4?v=2" poster="static/videos/cmp_bathtub_agent_only.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video></div>
+        <div class="cmp-cell is-ours"><div class="cmp-label">CoAct (Ours)</div>
+          <video src="static/videos/cmp_bathtub_ours.mp4?v=2" poster="static/videos/cmp_bathtub_ours.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BibTeX ===================== -->
+<section class="section" id="bibtex">
+  <div class="container is-max-desktop content">
+    <h2 class="title">BibTeX</h2>
+    <pre><code>@article{zhang2026coact,
+  title   = {CoAct: Contact-Grounded Human-Scene Interaction Synthesis with Agent Guidance},
+  author  = {Zhang, Xinyi and Li, Lei and Dai, Angela},
+  journal = {arXiv preprint},
+  year    = {2026}
+}</code></pre>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <p>This website is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+        It borrows the layout of the <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a> project page.</p>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="static/js/results.js?v=5"></script>
+</body>
+</html>

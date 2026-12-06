@@ -1,0 +1,36 @@
+{
+ "case": "treadmill",
+ "title": "Treadmill",
+ "prompt": "A man comes to the treadmill, presses the start button on the console, and begins running",
+ "frames": 77,
+ "fps": 15.0,
+ "n_verts": 10475,
+ "qmin": [
+  0.80421382188797,
+  0.6056102514266968,
+  0.06865131855010986
+ ],
+ "qscale": [
+  1.896687717817258e-05,
+  4.362664549262263e-05,
+  3.124674913124181e-05
+ ],
+ "camera": {
+  "position": [
+   3.3175,
+   1.7499,
+   1.9
+  ],
+  "target": [
+   1.2406,
+   1.1533,
+   0.6429
+  ],
+  "fov": 89.11144998842579
+ },
+ "synthetic": false,
+ "scene_faces": 1134267,
+ "scene_colors": true,
+ "textured": false,
+ "delta": true
+}

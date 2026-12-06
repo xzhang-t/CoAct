@@ -1,0 +1,36 @@
+{
+ "case": "office_ladder_h0",
+ "title": "Office ladder",
+ "prompt": "A man climbs the steel ladder against the wall step by step to the top and reaches up",
+ "frames": 77,
+ "fps": 15.0,
+ "n_verts": 10475,
+ "qmin": [
+  4.667136192321777,
+  0.802401065826416,
+  0.005001425743103027
+ ],
+ "qscale": [
+  1.9170345694874413e-05,
+  1.150667139881989e-05,
+  4.211502164253034e-05
+ ],
+ "camera": {
+  "position": [
+   5.5558,
+   4.6289,
+   1.55
+  ],
+  "target": [
+   5.3756,
+   2.1388,
+   1.4194
+  ],
+  "fov": 51.48141671246567
+ },
+ "synthetic": false,
+ "scene_faces": 469065,
+ "scene_colors": true,
+ "textured": false,
+ "delta": true
+}

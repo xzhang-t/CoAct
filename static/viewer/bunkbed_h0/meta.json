@@ -1,0 +1,36 @@
+{
+ "case": "bunkbed_h0",
+ "title": "Climb the bunk bed",
+ "prompt": "A man climbs up to the bunk bed",
+ "frames": 77,
+ "fps": 15.0,
+ "n_verts": 10475,
+ "qmin": [
+  1.4454607963562012,
+  1.4184752702713013,
+  0.024724245071411133
+ ],
+ "qscale": [
+  1.6342206436092965e-05,
+  2.8000355086987838e-05,
+  3.434702739468776e-05
+ ],
+ "camera": {
+  "position": [
+   1.0342,
+   1.2567,
+   2.5
+  ],
+  "target": [
+   2.3135,
+   2.678,
+   0.8897
+  ],
+  "fov": 74.06801099104642
+ },
+ "synthetic": false,
+ "scene_faces": 981434,
+ "scene_colors": true,
+ "textured": false,
+ "delta": true
+}

@@ -1,0 +1,36 @@
+{
+ "case": "bathtub_h2",
+ "title": "Step into the bathtub",
+ "prompt": "A man steps over the rim into the bathtub, sits down and lies back",
+ "frames": 77,
+ "fps": 15.0,
+ "n_verts": 10475,
+ "qmin": [
+  10.451408386230469,
+  3.880716562271118,
+  0.2985079288482666
+ ],
+ "qscale": [
+  2.1656869648722932e-05,
+  2.2527032342622988e-05,
+  2.6974128559231758e-05
+ ],
+ "camera": {
+  "position": [
+   9.2034,
+   4.5326,
+   1.55
+  ],
+  "target": [
+   11.6531,
+   4.7112,
+   1.0842
+  ],
+  "fov": 75.44433223310114
+ },
+ "synthetic": false,
+ "scene_faces": 497493,
+ "scene_colors": true,
+ "textured": false,
+ "delta": true
+}

@@ -1,0 +1,64 @@
+body { font-family: 'Noto Sans', sans-serif; color: #2b2930; }
+.publication-title { font-family: 'Google Sans', sans-serif; line-height: 1.2; }
+.publication-authors { font-family: 'Google Sans', sans-serif; }
+.publication-authors a { color: #7d4fb3 !important; }
+.publication-authors a:hover { text-decoration: underline; }
+.author-block { display: inline-block; margin: 0 .2em; }
+.publication-links { margin-top: 1.1rem; }
+.link-block { display: inline-block; margin: .25rem .15rem; }
+.is-static-soon { cursor: default; opacity: .75; }
+.coact { color: #7d4fb3; font-weight: 700; }
+.title.is-3 { font-family: 'Google Sans', sans-serif; }
+
+.teaser .hero-body { padding-top: 0; padding-bottom: 1.5rem; }
+.teaser-img { width: 100%; border-radius: 6px; }
+.teaser .subtitle { margin-top: .8rem; font-size: 1.15rem; }
+.method-img { width: 100%; margin-bottom: 1rem; }
+
+.publication-video { position: relative; width: 100%; border-radius: 10px; overflow: hidden; background: #000; }
+.publication-video video { display: block; width: 100%; }
+
+/* results: case chips + one stage that shows the video or the 3D viewer */
+.results-hint { color: #6a6478; margin-bottom: 1rem; }
+.case-chips { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: center; margin-bottom: 1rem; }
+.case-chip { border: 1px solid #d9d3e5; background: #fff; border-radius: 999px; padding: .28rem .8rem; font-size: .88rem; cursor: pointer; color: #2b2930; }
+.case-chip:hover { border-color: #7d4fb3; }
+.case-chip.is-active { background: #7d4fb3; border-color: #7d4fb3; color: #fff; }
+.case-chip.is-syn { border-style: dashed; }
+.case-chip.is-syn.is-active { border-style: solid; }
+.result-panel { border: 1px solid #e3dfeb; border-radius: 12px; overflow: hidden; background: #fff; box-shadow: 0 4px 18px rgba(30, 20, 60, .07); }
+.result-top { display: flex; align-items: center; justify-content: space-between; gap: .6rem; padding: .6rem .9rem; border-bottom: 1px solid #eee9f4; flex-wrap: wrap; }
+.result-title { font-family: 'Google Sans', sans-serif; font-weight: 500; font-size: 1.05rem; display: flex; align-items: center; gap: .5rem; }
+.mode-toggle { margin-bottom: 0 !important; }
+.mode-toggle .button { margin-bottom: 0 !important; }
+.mode-toggle .button.is-selected { background: #7d4fb3; border-color: #7d4fb3; color: #fff; }
+.result-stage { position: relative; width: 100%; aspect-ratio: 4 / 3; background: #f2f1f5; }
+.result-stage video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #f2f1f5; }
+.viewer3d { position: absolute; inset: 0; }
+.viewer3d canvas { width: 100% !important; height: 100% !important; display: block; cursor: grab; }
+.viewer3d canvas:active { cursor: grabbing; }
+.viewer-loading { position: absolute; inset: 0; display: grid; place-items: center; color: #6a6478; font-size: .95rem; pointer-events: none; }
+.viewer-bar { display: flex; align-items: center; gap: .6rem; padding: .5rem .9rem; border-top: 1px solid #eee9f4; }
+.viewer-bar input[type=range] { flex: 1; accent-color: #7d4fb3; min-width: 0; }
+.v-time { font-variant-numeric: tabular-nums; color: #6a6478; font-size: .85rem; min-width: 3.6rem; text-align: right; }
+.result-prompt { padding: .7rem .9rem .9rem; font-family: 'Castoro', serif; font-size: 1.08rem; color: #4a4453; }
+.result-prompt::before { content: '“'; } .result-prompt::after { content: '”'; }
+
+.cmp-video { width: 100%; border-radius: 8px; background: #000; }
+.cmp-cap { font-family: 'Castoro', serif; color: #4a4453; text-align: center; margin-top: .3rem; }
+
+@media (max-width: 768px) { .result-stage { aspect-ratio: 4 / 3.4; } .publication-title { font-size: 1.9rem !important; } }
+
+/* 11-27 user: bigger teaser; baselines as five single clips in one row */
+.teaser-wide { max-width: 1500px; margin: 0 auto; padding: 0 1.5rem; }
+.container.wide { max-width: 1500px; margin: 0 auto; }
+.cmp-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: .6rem; margin-bottom: 1.6rem; }
+.cmp-cell video { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; background: #000; display: block; }
+.cmp-label { text-align: center; font-family: 'Google Sans', sans-serif; font-size: .95rem; margin-bottom: .25rem; color: #2b2930; }
+.cmp-cell.is-ours .cmp-label { color: #7d4fb3; font-weight: 700; }
+.cmp-cell.is-ours video { outline: 3px solid #7d4fb3; outline-offset: -3px; }
+.cmp-cap { margin-bottom: .5rem; }
+@media (max-width: 900px) { .cmp-row { grid-template-columns: repeat(2, 1fr); } }
+
+/* author display rules (grid/flex) beat the UA [hidden] rule: the "Loading 3D" overlay and the viewer bar never hid */
+[hidden] { display: none !important; }
