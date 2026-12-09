@@ -94,17 +94,5 @@
   "title": "Bangkok tricycle (synthetic)",
   "prompt": "Climb onto the canopied tricycle parked by the curb and sit down on its passenger seat.",
   "synthetic": true
- },
- {
-  "case": "gym_bike_h0",
-  "title": "Gym recumbent bike (synthetic)",
-  "prompt": "Walk to the recumbent exercise bike, sit down on its seat, put both feet on the pedals, grip the handlebar and pedal.",
-  "synthetic": true
- },
- {
-  "case": "gym_bike_h1",
-  "title": "Gym recumbent bike h1 (synthetic)",
-  "prompt": "Walk to the recumbent exercise bike, sit down on its seat, put both feet on the pedals, grip the handlebar and pedal.",
-  "synthetic": true
  }
 ]

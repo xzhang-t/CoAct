@@ -6,7 +6,7 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 
 const ORDER = ['beanbag_h0', 'bathtub_h2', 'bike_h0', 'sofa_h0', 'treadmill', 'roman_chair_h0', 'pull_up', 'climb_shelf', 'bunkbed_h0',
-  'office_ladder_h0', 'tall_ladder_h0', 'washing_hand_h0', 'play_drums_h0', 'pool_shot_hall_h2', 'jeep', 'bangkok', 'gym_bike_h0', 'gym_bike_h1'];
+  'office_ladder_h0', 'tall_ladder_h0', 'washing_hand_h0', 'play_drums_h0', 'pool_shot_hall_h2', 'jeep', 'bangkok'];
 const $ = id => document.getElementById(id);
 let INDEX = {}, current = null, mode = 'video';
 
