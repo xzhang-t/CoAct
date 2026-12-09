@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.4/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css?v=2">
+  <link rel="stylesheet" href="static/css/index.css?v=3">
   <script type="importmap">
     { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
                    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
@@ -46,6 +46,7 @@
 <section class="hero teaser">
   <div class="container teaser-wide">
     <div class="hero-body">
+      <video class="teaser-film" src="static/videos/bridge_film.mp4" poster="static/videos/bridge_film.jpg" controls muted autoplay loop playsinline preload="metadata"></video>
       <img src="static/images/teaser.jpg" alt="CoAct teaser" class="teaser-img">
       <h2 class="subtitle has-text-centered">
         <span class="coact">CoAct</span> synthesizes 4D human-scene interactions in real 3D scans from a text prompt, through explicit, revisable 3D contact plans.
@@ -96,7 +97,6 @@
 <section class="section" id="results">
   <div class="container is-max-desktop">
     <h2 class="title is-3 has-text-centered">Results</h2>
-    <p class="has-text-centered results-hint">Pick an interaction, then switch between the rendered <b>video</b> and an interactive <b>3D view</b> (drag to orbit, scroll to zoom). The 3D view shows the scene around the person.</p>
     <div class="case-chips" id="case-chips"></div>
     <div class="result-panel">
       <div class="result-top">
@@ -128,7 +128,7 @@
 <section class="section">
   <div class="container wide">
     <h2 class="title is-3 has-text-centered">Comparison to Baselines</h2>
-    <div class="content has-text-centered"><p>The same scene, prompt and camera for every method. <a class="cmp-replay" href="#" onclick="document.querySelectorAll('.cmp-row video').forEach(v=>{v.currentTime=0;v.play();});return false;">Replay all</a></p></div>
+    <div class="content has-text-centered"><p><a class="cmp-replay" href="#" onclick="document.querySelectorAll('.cmp-row video').forEach(v=>{v.currentTime=0;v.play();});return false;">Replay all</a></p></div>
     <p class="cmp-cap">“A man walks to the beanbag, turns around and drops backwards into it”</p>
     <div class="cmp-row" data-group="beanbag">
         <div class="cmp-cell"><div class="cmp-label">TRUMANS</div>

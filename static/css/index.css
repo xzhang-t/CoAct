@@ -62,3 +62,5 @@ body { font-family: 'Noto Sans', sans-serif; color: #2b2930; }
 
 /* author display rules (grid/flex) beat the UA [hidden] rule: the "Loading 3D" overlay and the viewer bar never hid */
 [hidden] { display: none !important; }
+/* 12-09 user: Star Trek bridge film above the teaser */
+.teaser-film { width: 100%; display: block; border-radius: 6px; margin-bottom: 1.5rem; background: #000; }
