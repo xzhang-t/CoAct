@@ -25,7 +25,7 @@ const cache = {};
 async function loadCase(c) {
   if (cache[c]) return cache[c];
   const meta = await (await fetch(`static/viewer/${c}/meta.json`)).json();
-  const [b, f, gltf] = await Promise.all([bytes(`static/viewer/${c}/body.bin.gz`), faces(), new GLTFLoader().loadAsync(`static/viewer/${c}/scene.glb`, e => { if (current === c) $('r-loading').textContent = `Loading 3D… ${(e.loaded / 1e6).toFixed(1)}${e.total ? ' / ' + (e.total / 1e6).toFixed(1) : ''} MB`; })]);
+  const [b, f, gltf] = await Promise.all([bytes(`static/viewer/${c}/body.bin.gz`), faces(), new GLTFLoader().loadAsync(`static/viewer/${c}/scene.glb?v=2`, e => { if (current === c) $('r-loading').textContent = `Loading 3D… ${(e.loaded / 1e6).toFixed(1)}${e.total ? ' / ' + (e.total / 1e6).toFixed(1) : ''} MB`; })]);
   const q = new Uint16Array(b.buffer, b.byteOffset, b.byteLength / 2), n = meta.n_verts, F = meta.frames;
   if (meta.delta) { const L = n * 3; for (let i = L; i < q.length; i++) q[i] = (q[i] + q[i - L]) & 0xffff; }   // frame-to-frame deltas (uint16, mod 2^16)
   const pos = new Float32Array(q.length);
