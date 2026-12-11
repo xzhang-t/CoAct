@@ -4,7 +4,7 @@
 
 <sup>1</sup>Technical University of Munich, <sup>2</sup>University of Virginia
 
-### [Project Page](https://xzhang-t.github.io/CoAct/) | Paper (coming soon)
+### [Project Page](https://xzhang-t.github.io/CoAct/) | [Paper](https://arxiv.org/abs/2612.17010)
 
 ## Code
 
