@@ -1,0 +1,63 @@
+{
+ "version": "keyframe_repair_policy_v2",
+ "gate": {
+  "contact_cm": 2.0,
+  "seat_support_contact_cm": 3.0,
+  "scene_in_body_cm": 3.0,
+  "scene_sdf_cm": 3.0,
+  "feet_below_floor_cm": 3.0,
+  "support_region_allowance_cm": 3.0,
+  "note": "Thresholds are the audit's provisional review values awaiting user calibration; VPoser deviation is reported but never gates (audit: naturalness requests review only)."
+ },
+ "b_variants": {
+  "freeze": [],
+  "note": "retain the bounded support-root-translation search; free_root remains disabled. This is separate from optimizing root translation and rotation freely during B/C. Safe defaults have no implicit freezes; modified_joints never determines freeze_joints.",
+  "freeze_rootshift_sib": [
+   "--support_root_shift",
+   "0.08",
+   "--support_far_m",
+   "0",
+   "--scene_in_body",
+   "--w_scene_in_body",
+   "500"
+  ]
+ },
+ "max_attempts": 2,
+ "judge_top": 4,
+ "b_param_space": {
+  "freeze_joints": "explicit subset of the 21 body joints; default [] with a plan-supported orientation reason for each nonempty choice; independent of modified_joints and keep_joints",
+  "support_root_shift_m": [
+   0.0,
+   0.15
+  ],
+  "w_scene_in_body": [
+   0.0,
+   1000.0
+  ],
+  "w_pen": [
+   25.0,
+   400.0
+  ],
+  "note": "The author chooses one extra B variant ('agent') inside these ranges. support_root_shift_m > 0 also sets --support_far_m 0; w_scene_in_body 0 = off; w_pen default of the B command is 50.",
+  "w_self": [
+   0.0,
+   0.05
+  ]
+ },
+ "garbage": {
+  "max_joint_change_deg": 90.0,
+  "max_contact_error_cm": 15.0,
+  "max_scene_in_body_cm": 15.0,
+  "note": "A candidate exceeding any of these is excluded before ranking/judging. Joint change is measured against the naturalized input of the attempt."
+ },
+ "fallback": "If no candidate of any attempt ranks strictly better than the selected keyframe (fewer gate failures, or equal and smaller excess), the selected keyframe is kept (status kept_original).",
+ "rewrite": {
+  "trunk_twist_deg": 45.0,
+  "require_vlm_below_pass": true,
+  "severe_penetration_cm": 6.0,
+  "severe_self_collision_cm": 5.0,
+  "low_scores_trigger": true,
+  "severe_contact_cm": 10.0,
+  "limb_crossing_trigger": true
+ }
+}

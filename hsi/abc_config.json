@@ -1,0 +1,401 @@
+{
+ "version": "abc_config_v2",
+ "switch": "Off unless selected: stageab_settings --abc-config <this file> (or env ABC_CONFIG=<path>|1); optimize_frame_pose --unified_metric; keyframe_repair / gate_all / motion scorers: env ABC_UNIFIED_METRIC=1 (keyframe_repair.run --param-search for the bounded search). With the switch off every entry point behaves exactly as (verified on sofa kf_0108 stage A).",
+ "search_policy": {
+  "default_mode": "efficient",
+  "batch_size": 4,
+  "max_variants": 4,
+  "motion_order": [
+   "light",
+   "default",
+   "sib3x",
+   "heavy",
+   "legacy"
+  ],
+  "motion_expand": false
+ },
+ "defaults": {
+  "stage_a_policy": "collision_first",
+  "A": [
+   "--scene_in_body",
+   "--rigid_max_shift",
+   "0.1",
+   "--rigid_max_angle",
+   "10",
+   "--support_region_allowance",
+   "0.03",
+   "--contact_point",
+   "surface",
+   "--unified_metric"
+  ],
+  "B": [
+   "--support_region_allowance",
+   "0.03",
+   "--contact_point",
+   "surface",
+   "--unified_metric",
+   "--limb_crossing"
+  ],
+  "contact_point": "surface",
+  "C": "post_b_vposer.py inherits B's command (all B flags incl. the allowance); nothing separate"
+ },
+ "inputs": {
+  "note": "The ONLY things allowed to differ between a draft and a video A/B/C run (abc_config.py compare fails on anything else).",
+  "list": {
+   "body model / gender": "draft SMPLX_MALE male (the draft's VPoser fit), video SMPLX_NEUTRAL neutral (GVHMR)",
+   "contact source": "draft contacts/<key>/<hid>/full_contacts.json (authored exact points); video rich_contacts from the VLM/video decisions (may carry target snaps, allowed_surface_region)",
+   "ambiguous contact radius": "draft 0 (exact authored points); video 0.10 m tangent disk for explicitly ambiguous contacts",
+   "per-keyframe pen_parts / affected-limb joint_reg": "selected from each keyframe's own stage-A metrics (stageab_settings.affected_limbs)",
+   "scene / SDF / assets / asset transforms": "each run's own crop, SDF build and completed slabs (moving parts: video only)",
+   "pose source profile": "shared (draft, aligned GVHMR) vs astra_initialization (Astra-authored inputs only)",
+   "input/output paths, knee_guard_settings, pose_budget_reference_npz": "per run"
+  },
+  "settings_keys": [
+   "scene_sdf",
+   "scene_assets",
+   "scene_asset_transforms",
+   "ambiguous_contact_radius_m",
+   "pose_profile",
+   "profile",
+   "abc_config",
+   "contact_policy"
+  ],
+  "command_flags": [
+   "--input_npz",
+   "--output_npz",
+   "--rich_contacts",
+   "--native_smplx_model",
+   "--native_gender",
+   "--scene_sdf",
+   "--scene_mesh",
+   "--scene_bundle",
+   "--pen_parts",
+   "--knee_guard_settings",
+   "--pose_budget_reference_npz",
+   "--abc_config"
+  ],
+  "base_joint_reg_keys": [
+   "@all",
+   "@spine",
+   "neck",
+   "head"
+  ],
+  "note_joint_reg": "--joint_reg_weight entries other than base_joint_reg_keys are per-keyframe affected-limb inputs (and free_input_orientation_joints of the astra profile)"
+ },
+ "search_space": {
+  "note": "Bounded parameters the model may choose for a keyframe that FAILS the gate (keyframe_repair --param-search and the repair's B variant). Values outside the bounds are clamped (recorded). Replaces policy.json b_param_space when ABC_UNIFIED_METRIC=1; abc_config.py check-policy validates policy.json against it.",
+  "A": {
+   "rigid_max_shift_m": [
+    0.05,
+    0.15
+   ],
+   "rigid_max_angle_deg": [
+    5.0,
+    15.0
+   ],
+   "support_region_allowance_m": [
+    0.0,
+    0.03
+   ]
+  },
+  "B": {
+   "scene_in_body": [
+    false,
+    true
+   ],
+   "w_scene_in_body": [
+    0.0,
+    1000.0
+   ],
+   "w_pen": [
+    25.0,
+    400.0
+   ],
+   "support_root_shift_m": [
+    0.0,
+    0.15
+   ],
+   "support_region_allowance_m": [
+    0.0,
+    0.03
+   ],
+   "freeze_joints": "subset of the 21 SMPL-X body joints (names as keyframe_repair/common.py BODY_JOINTS)",
+   "w_self": [
+    0.0,
+    0.05
+   ],
+   "w_crossing": [
+    0.0,
+    100.0
+   ],
+   "crossing_margin_m": [
+    0.005,
+    0.03
+   ]
+  },
+  "flag_rules": "A: --rigid_max_shift / --rigid_max_angle replace the defaults; support_region_allowance_m -> --support_region_allowance (A and/or B; the loss only, the metric keeps metric.support_region_allowance_cm). B: scene_in_body true -> --scene_in_body --w_scene_in_body w (w 0 = off); support_root_shift_m > 0 -> --support_root_shift x --support_far_m 0; w_pen -> --w_pen (B default 50); freeze_joints -> --freeze_joints. C inherits B. w_crossing -> --limb_crossing --w_crossing w (limb bone through a thin scan surface: plane hinge on the crossed triangle, pose_metric.limb_crossings; B default 20, 0 = off); crossing_margin_m -> --crossing_margin (default 0.015)."
+ },
+ "safe_variants": {
+  "note": "Always run for a failing keyframe, so an agent-chosen variant is never the only option. 'default' = the config defaults as they are (a replay of the keyframe's own A/B/C under this config).",
+  "repair_rule": "modified_joints is authoring provenance only. Safe repair variants have no implicit freezes; an agent may explicitly request a justified freeze list independently of VPoser keep_joints. Legacy variant IDs are retained for saved-result compatibility.",
+  "default": {
+   "A": {},
+   "B": {},
+   "search_only": true
+  },
+  "B_sib500": {
+   "A": {},
+   "B": {
+    "scene_in_body": true,
+    "w_scene_in_body": 500
+   }
+  },
+  "B_sib500_noregion": {
+   "A": {
+    "support_region_allowance_m": 0.0
+   },
+   "B": {
+    "scene_in_body": true,
+    "w_scene_in_body": 500,
+    "support_region_allowance_m": 0.0
+   }
+  },
+  "freeze": {
+   "A": {},
+   "B": {
+    "freeze_joints": []
+   },
+   "repair_only": true
+  },
+  "root_policy": "retain the bounded support-root-translation search; free_root remains disabled. This is separate from optimizing root translation and rotation freely during B/C.",
+  "freeze_rootshift_sib": {
+   "A": {},
+   "B": {
+    "support_root_shift_m": 0.08,
+    "scene_in_body": true,
+    "w_scene_in_body": 500,
+    "freeze_joints": []
+   }
+  },
+  "B_crossing50": {
+   "A": {},
+   "B": {
+    "scene_in_body": true,
+    "w_scene_in_body": 500,
+    "w_crossing": 50
+   },
+   "crossing_only": true
+  },
+  "B_crossing_rootshift": {
+   "A": {},
+   "B": {
+    "scene_in_body": true,
+    "w_scene_in_body": 500,
+    "w_crossing": 20,
+    "support_root_shift_m": 0.08
+   },
+   "crossing_only": true
+  }
+ },
+ "fit_regression": {
+  "version": "numerical_fit_regression_v1",
+  "min_relative_increase": 0.5,
+  "min_increase_in_tolerances": 1.0,
+  "require_after_above_tolerance": true,
+  "scope": "Director hints only. Require all three: after exceeds its existing tolerance, increase reaches one tolerance, and increase is at least 50% of before. Small changes are accepted. No hard rejection, implicit keeps, VLM calls, or full redraft. Provisional configurable defaults."
+ },
+ "pose_scoring": {
+  "version": "pose_score_v2",
+  "weights": {
+   "penetration": 1.0,
+   "contact": 1.0,
+   "vposer": 1.0,
+   "vlm": 1.0
+  },
+  "penetration_scale_cm": 2.0,
+  "vposer_scale_deg": 12.0,
+  "vlm_pass_score": 60.0,
+  "normalization": "Numeric score = 100 / (1 + error / scale). Contact error is the worst normal/tangent ratio to that contact's existing tolerance. No contacts is not applicable (score 100). VLM uses the fixed 0-100 rubric. Overall is the weighted mean of all four; missing VLM has no overall score.",
+  "vposer_pass_score": 60.0,
+  "penetration_mode": "geo_depth",
+  "contact_mode": "geo_weighted"
+ },
+ "selection": {
+  "max_agent_variants": 2,
+  "rank": "pose_metric.rank_key on the C output (n_failures, excess_cm, soft_cm); A/B outputs are diagnostics",
+  "judge": "only when 2+ top candidates are 'close' (metric.close); otherwise the top-ranked candidate is taken without a model call",
+  "judge_top": 4,
+  "keep_original": "a candidate replaces the selected keyframe only if it ranks strictly better (rank_key) than the selected keyframe"
+ },
+ "metric": {
+  "version": "pose_metric_v1",
+  "scene_cm": 3.0,
+  "scan_tolerance_m": 0.005,
+  "scan_max_dist_m": 0.15,
+  "scan_crop_m": 0.02,
+  "support_region_allowance_cm": 3.0,
+  "contact_point": "surface",
+  "target_allowances": [
+   {
+    "name": "seat_knee_back_support",
+    "match": "glute|pelvis|buttock|ischial|sacr|knee|(^|_)back($|_)",
+    "support_only": true,
+    "depth_cm": 3.0,
+    "radius_m": 0.15
+   },
+   {
+    "name": "any_contact",
+    "match": ".",
+    "support_only": false,
+    "depth_cm": 2.0,
+    "radius_m": 0.1
+   }
+  ],
+  "contact": {
+   "normal_gap_cm": 2.0,
+   "support_normal_gap_cm": 3.0,
+   "tangential_cm": 2.0,
+   "support_tangential_cm": 3.0,
+   "seat_tangential_cm": 15.0
+  },
+  "feet_below_floor_cm": 3.0,
+  "floor_target_cm": 3.0,
+  "geo": {
+   "deep_cm": 2.0,
+   "detach_cm": 2.0,
+   "formula": "Motion GEO = max(0, 50 * (1 - weighted_penetration_rate) + contact_pct / 2 - external_support.penalty_points). Pose GEO unchanged; NAT separate.",
+   "weighted_penetration": {
+    "depth_weight": 0.5,
+    "crossing_weight": 0.5,
+    "full_depth_cm": 5.0
+   }
+  },
+  "close": {
+   "excess_cm": 0.5,
+   "soft_cm": 1.0
+  },
+  "naturalness": {
+   "key_joints": [
+    "left_knee",
+    "right_knee",
+    "left_ankle",
+    "right_ankle",
+    "left_foot",
+    "right_foot",
+    "left_elbow",
+    "right_elbow",
+    "left_wrist",
+    "right_wrist",
+    "head",
+    "left_hip",
+    "right_hip"
+   ],
+   "angle_joints": [
+    "left_knee",
+    "right_knee",
+    "left_ankle",
+    "right_ankle",
+    "left_foot",
+    "right_foot",
+    "left_elbow",
+    "right_elbow",
+    "left_wrist",
+    "right_wrist"
+   ],
+   "draft_to_fit": {
+    "mean_joint_cm": 8.0,
+    "key_joint_cm": 20.0,
+    "bone_angle_deg": 30.0,
+    "measure": "draft keyframe (planned_motion world_joints) vs its first VPoser fit (vposer_fit/fit_XXXX), 22 body joints, pelvis-relative positions; bone angle = angle between the parent->joint bone directions"
+   },
+   "projection": {
+    "mean_joint_deg": 12.0,
+    "joint_deg": 30.0,
+    "measure": "optimized pose vs its VPoser projection (automatic_pose_refinement.project, the Diagnoser's per-joint rotation change); C's own trigger is 12 deg per joint"
+   },
+   "revert_tol_deg": 15.0,
+   "vlm_calls_per_keyframe": 1
+  },
+  "loss_vs_metric": [
+   "Optimizer SDF loss: same field; seated region allowance 3 cm in the loss AND the metric; same seat-target allowance (3 cm within 15 cm, ramped). Differences: the loss has NO 2 cm allowance near non-seat contact targets and still uses target-radius allowances only, while the metric also covers the whole contact mesh + a 5 cm band (metric.contact_region) and gates the excess at 3 cm (metric.scene_cm); the loss is stricter there.",
+   "Scan points inside the body: ranked in collision-first A (--scene_in_body), a loss in B/C only with --scene_in_body (safe variant B_sib500 / search dimension); default B does not see it -- this is the main loss/metric gap (sofa kf_0076).",
+   "Contacts: the loss pulls the patch to the target point (rich_contact_loss, normal/direction terms); the metric accepts sliding along seat/backrest supports (15 cm) -- the loss is stricter.",
+   "Feet below the floor: no explicit loss term (the floor is part of the scan/SDF).",
+   "VPoser: B prior weight .001 + C projection; the metric only reports it."
+  ],
+  "contact_region": {
+   "enabled": true,
+   "band_m": 0.05
+  },
+  "motion_support": {
+   "version": "external_support_v1",
+   "detach_cm": 2.0,
+   "max_penalty_points": 50.0,
+   "horizontal_normal_min": 0.6,
+   "target_neighbourhood_m": 0.1
+  }
+ },
+ "motion_refine_protection": {
+  "depth_regression_weight": 10000.0,
+  "surface_allowance_radius_m": 0.03,
+  "depth_regression_tolerance_m": 0.01,
+  "new_crossing_multiplier": 3.0,
+  "note": "CUDA input skin allowance with a 3 cm configurable geodesic halo, no temporal spread; sum squared vertex regressions independently before averaging frames. New frame/bone crossings retain stronger hinges."
+ },
+ "refine_search": {
+  "settings": [
+   {
+    "id": "legacy",
+    "args": [
+     "--no-scan-in-body"
+    ]
+   },
+   {
+    "id": "light",
+    "args": [
+     "--w_pen",
+     "300",
+     "--w-scan-in-body",
+     "300"
+    ]
+   },
+   {
+    "id": "default",
+    "args": []
+   },
+   {
+    "id": "sib3x",
+    "args": [
+     "--w-scan-in-body",
+     "3000"
+    ]
+   },
+   {
+    "id": "heavy",
+    "args": [
+     "--w_pen",
+     "3000",
+     "--w-scan-in-body",
+     "3000"
+    ]
+   }
+  ],
+  "parallel": 3,
+  "selection": {
+   "forbidden_depth_max_cm": 1.0,
+   "pass_through_max_cm": 5.0,
+   "geo_slack": 3.0,
+   "rule": "eligible = every limb group's non-support pass-through depth and excess self depth <= pass_through_max_cm (none eligible: fewest violations); forbidden labels use ordinary collision by default, with forbidden_depth_max_cm active only for explicit historical replay PLAN_FORBIDDEN_CONTACTS=1; keep GEO + NAT >= best GEO + NAT - geo_slack (GEO alone without NAT); pick the smallest damage_cm = mean per-frame body-shape displacement from the fitted motion with centroid removed + mean keyframe deviation (cm)"
+  }
+ },
+ "self_collision": {
+  "policy": "cross_body_v1",
+  "weight": 0.01,
+  "tolerance_m": 0.02,
+  "depth_scale_m": 0.03,
+  "peak_scale": 0.25,
+  "refresh_every": 5,
+  "scope": "Between torso, left/right arms and left/right legs; no within-limb pairs. Topological joins excluded. Soft normalized excess-depth penalty; same rule in B and C.",
+  "search_note": "Try a small w_self adjustment only for substantial cross-body overlap; preserve contact/scene/VPoser tradeoffs. No automatic redraft."
+ }
+}

@@ -1,0 +1,12 @@
+config.sh
+/runs/
+/assets/
+/data/
+/examples/*
+!/examples/README.md
+/third_party/
+__pycache__/
+*.pyc
+.opus_*
+.model_max_concurrent.json
+.DS_Store

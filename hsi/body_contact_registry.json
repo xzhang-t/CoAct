@@ -1,0 +1,3803 @@
+{
+ "version": "body_contact_registry_v1",
+ "created": "2026-11-02",
+ "patch_template": "SMPLX_MALE.npz",
+ "skin_point_template": "SMPLX_NEUTRAL.npz",
+ "note": "ids = legacy feature names; see body_contact_registry.py / README_body_contact_registry.md",
+ "entries": {
+  "left_instep": {
+   "id": "left_instep",
+   "side": "left",
+   "part": "instep",
+   "description": "instep: top of the left foot (dorsal midfoot) just in front of the ankle crease = the front of the ankle at ankle level; on the foot, moves rigidly with the ankle",
+   "usage": "a bar or roller over the front of the ankle / top of the foot (foot hooked under it); this registry has no separate distal-shin part: an ankle-level restraint uses instep",
+   "aliases": [
+    "ankle_front_l",
+    "dorsal_foot_l",
+    "front_of_ankle_l",
+    "instep_ankle_l",
+    "left_ankle_front",
+    "left_dorsal_foot",
+    "left_front_of_ankle",
+    "left_instep_ankle"
+   ],
+   "routing": {
+    "limb": "left_leg",
+    "ik_role": "endpoint",
+    "station_m": 0.0,
+    "distal_joint": "left_ankle"
+   },
+   "patch": {
+    "vertices": [
+     5888,
+     5889,
+     5886,
+     8859,
+     8860,
+     8861,
+     5880,
+     5926,
+     5922,
+     5919,
+     5923,
+     5927,
+     5918,
+     5924,
+     5896,
+     5898,
+     5894,
+     5892
+    ],
+    "faces": [
+     4419,
+     4420,
+     4433,
+     4438,
+     4445,
+     4447,
+     4451,
+     4465,
+     4522,
+     4527,
+     4560,
+     4619,
+     5090,
+     5309,
+     5326,
+     5363,
+     5417,
+     8928,
+     14950,
+     14969,
+     14976,
+     14978,
+     14982,
+     14996,
+     15058,
+     15091,
+     15148,
+     15150,
+     15158,
+     15619,
+     15838,
+     15856,
+     15946,
+     19449
+    ],
+    "template_center": [
+     0.11037711799144745,
+     -1.302331566810608,
+     0.027318090200424194
+    ],
+    "template_normal": [
+     0.24720707535743713,
+     0.864203691482544,
+     0.4382244050502777
+    ],
+    "definition": "left dorsal midfoot"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       5922,
+       8859,
+       8860
+      ],
+      "bary": [
+       0.43176773675420166,
+       0.25229042074341484,
+       0.31594184250238344
+      ],
+      "offset_m": 0.004709432240052309,
+      "patch_dist_m": 0.013192291553880454,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "left_instep"
+     }
+    ],
+    "template_points": [
+     [
+      0.11096,
+      -1.243907,
+      0.020613
+     ]
+    ],
+    "outward_normals": [
+     [
+      0.34785,
+      0.78472,
+      0.51305
+     ]
+    ],
+    "signed_distance_template_m": [
+     0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "left_calf": {
+   "id": "left_calf",
+   "side": "left",
+   "part": "calf",
+   "description": "calf: posterior left lower leg over the calf muscle belly, at MID-SHANK 0.28 m above the ankle joint (NOT at the ankle or heel)",
+   "usage": "back of the mid lower leg on a surface or bar below / behind the shank",
+   "aliases": [
+    "calf_mid_posterior_l",
+    "calf_posterior_l",
+    "left_calf_mid_posterior",
+    "left_calf_posterior"
+   ],
+   "routing": {
+    "limb": "left_leg",
+    "ik_role": "endpoint",
+    "station_m": 0.2801,
+    "distal_joint": "left_ankle"
+   },
+   "patch": {
+    "vertices": [
+     4098,
+     4100,
+     3817,
+     3722,
+     3815,
+     3723,
+     4102,
+     4103,
+     3720,
+     3721,
+     4101,
+     4099,
+     4158,
+     3741,
+     4160,
+     3816,
+     3711,
+     4108
+    ],
+    "faces": [
+     3072,
+     3247,
+     3412,
+     4106,
+     4125,
+     4149,
+     4266,
+     4482,
+     4670,
+     4730,
+     4753,
+     4782,
+     4836,
+     5000,
+     5399,
+     13606,
+     13781,
+     13809,
+     13945,
+     14638,
+     14639,
+     14681,
+     14725,
+     14797,
+     14799,
+     15013,
+     15201,
+     15271,
+     15284,
+     15367,
+     15531,
+     15804,
+     15928,
+     16230
+    ],
+    "template_center": [
+     0.10270403325557709,
+     -0.9947180151939392,
+     -0.10331062227487564
+    ],
+    "template_normal": [
+     -0.03525043651461601,
+     0.06975235044956207,
+     -0.996941328048706
+    ],
+    "definition": "left posterior lower-leg skin"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       4098,
+       3723,
+       3817
+      ],
+      "bary": [
+       0.6959439628515974,
+       0.23612590199806585,
+       0.06793013515033673
+      ],
+      "offset_m": 0.009981858003247614,
+      "patch_dist_m": 0.011393133529102598,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "left_calf"
+     }
+    ],
+    "template_points": [
+     [
+      0.100034,
+      -0.953131,
+      -0.115772
+     ]
+    ],
+    "outward_normals": [
+     [
+      -0.14414,
+      0.1256,
+      -0.98155
+     ]
+    ],
+    "signed_distance_template_m": [
+     -0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "left_gluteal": {
+   "id": "left_gluteal",
+   "side": "left",
+   "part": "gluteal",
+   "description": "left buttock: posterior skin over the left ischial tuberosity (sit bone)",
+   "usage": "one-sided sitting / leaning on one buttock; for normal sitting use the bilateral gluteal",
+   "aliases": [
+    "buttock_l",
+    "gluteal_side_l",
+    "left_buttock",
+    "left_gluteal_side"
+   ],
+   "routing": {
+    "limb": "pelvis",
+    "ik_role": "pelvis",
+    "station_m": null,
+    "distal_joint": null
+   },
+   "patch": {
+    "vertices": [
+     3463,
+     5666,
+     3469,
+     3464,
+     5665,
+     3468,
+     3513,
+     3462,
+     5667,
+     5673,
+     3501,
+     3465,
+     3514,
+     5661,
+     5674,
+     3867,
+     5681,
+     5682
+    ],
+    "faces": [
+     1573,
+     3081,
+     3125,
+     4189,
+     4215,
+     4402,
+     4592,
+     4745,
+     4851,
+     4856,
+     4929,
+     5339,
+     5343,
+     5605,
+     5775,
+     5781,
+     12122,
+     13597,
+     13659,
+     13902,
+     13916,
+     14618,
+     14721,
+     14746,
+     14933,
+     15123,
+     15382,
+     15460,
+     15868,
+     15872,
+     15916,
+     16134,
+     16303,
+     16309
+    ],
+    "template_center": [
+     0.09418904781341553,
+     -0.5073062181472778,
+     -0.12038861215114594
+    ],
+    "template_normal": [
+     0.237720787525177,
+     -0.39504340291023254,
+     -0.8873722553253174
+    ],
+    "definition": "left posterior buttock skin"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       3463,
+       5666,
+       5665
+      ],
+      "bary": [
+       0.27737746239113636,
+       0.611416705754686,
+       0.11120583185417762
+      ],
+      "offset_m": 0.006744640242226137,
+      "patch_dist_m": 0.006591574739329607,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "left_gluteal"
+     }
+    ],
+    "template_points": [
+     [
+      0.097997,
+      -0.491606,
+      -0.126083
+     ]
+    ],
+    "outward_normals": [
+     [
+      0.33662,
+      -0.453,
+      -0.82551
+     ]
+    ],
+    "signed_distance_template_m": [
+     -0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   },
+   "position_constraint": "body_surface_to_target",
+   "contact_surface": {
+    "mapping": "../align3d/body_contact_surfaces.json",
+    "feature": "left_gluteal",
+    "version": "body_contact_surface_v1"
+   }
+  },
+  "left_sole": {
+   "id": "left_sole",
+   "side": "left",
+   "part": "sole",
+   "description": "sole centre: plantar forefoot of the left foot under the metatarsal heads (ball of the foot) (on the foot, moves rigidly with the ankle)",
+   "usage": "standing, walking, pushing against a surface with the foot; a flat whole-foot plant also uses the sole id (heel is a separate part)",
+   "aliases": [
+    "ball_of_foot_l",
+    "foot_l",
+    "forefoot_l",
+    "left_ball_of_foot",
+    "left_foot",
+    "left_forefoot",
+    "left_sole_center",
+    "left_sole_centre",
+    "sole_center_l",
+    "sole_centre_l"
+   ],
+   "routing": {
+    "limb": "left_leg",
+    "ik_role": "endpoint",
+    "station_m": 0.0,
+    "distal_joint": "left_ankle"
+   },
+   "patch": {
+    "vertices": [
+     5791,
+     5794,
+     5806,
+     5813,
+     5850,
+     5851,
+     5906,
+     5907,
+     5908,
+     5909,
+     5912,
+     5913
+    ],
+    "faces": [
+     4284,
+     4320,
+     4415,
+     4421,
+     4422,
+     4551,
+     5079,
+     5204,
+     5226,
+     5376,
+     14815,
+     14953,
+     14993,
+     14994,
+     15082,
+     15733,
+     15794,
+     15853,
+     15905,
+     15919
+    ],
+    "template_center": [
+     0.09459453821182251,
+     -1.3574771881103516,
+     0.09361105412244797
+    ],
+    "template_normal": [
+     -0.16239126026630402,
+     -0.986725926399231,
+     0.0010334603721275926
+    ],
+    "definition": "left plantar forefoot centre",
+    "selection": "Existing canonical five-point patch definition"
+   },
+   "contact_point": {
+    "mode": "centroid",
+    "skin_points": [],
+    "template_points": [
+     [
+      0.094252,
+      -1.300471,
+      0.081199
+     ]
+    ],
+    "outward_normals": [
+     [
+      -0.17637,
+      -0.98425,
+      -0.01226
+     ]
+    ],
+    "signed_distance_template_m": [
+     -0.00045
+    ],
+    "method": "patch centroid (palm / sole / fingertip contact point)"
+   }
+  },
+  "left_heel": {
+   "id": "left_heel",
+   "side": "left",
+   "part": "heel",
+   "description": "plantar heel pad of the left foot, under the heel bone, behind the ankle; faces DOWN (on the foot, moves rigidly with the ankle)",
+   "usage": "heel strike, heel-down support, heel resting on a surface",
+   "aliases": [
+    "heel_pad_l",
+    "left_heel_pad",
+    "left_plantar_heel",
+    "plantar_heel_l"
+   ],
+   "routing": {
+    "limb": "left_leg",
+    "ik_role": "endpoint",
+    "station_m": 0.0,
+    "distal_joint": "left_ankle"
+   },
+   "patch": {
+    "vertices": [
+     8888,
+     8921,
+     8889,
+     8922,
+     8920,
+     8924,
+     8930,
+     8887,
+     8923,
+     8934,
+     8929,
+     8918,
+     8916,
+     8915,
+     8891,
+     8925,
+     8885,
+     8919
+    ],
+    "faces": [
+     4546,
+     4547,
+     4548,
+     4550,
+     4555,
+     4571,
+     4575,
+     4874,
+     4875,
+     4876,
+     5072,
+     5074,
+     5075,
+     5077,
+     5684,
+     5707,
+     5784,
+     5866,
+     5887,
+     14975,
+     15078,
+     15079,
+     15081,
+     15086,
+     15405,
+     15406,
+     15407,
+     15604,
+     15605,
+     15607,
+     16213,
+     16312,
+     16394,
+     16415
+    ],
+    "template_center": [
+     0.09285245835781097,
+     -1.3533680438995361,
+     -0.08254649490118027
+    ],
+    "template_normal": [
+     -0.11939036101102829,
+     -0.9835138916969299,
+     -0.13581757247447968
+    ],
+    "definition": "Plantar hindfoot, downward template normal, posterior to ankle Z + 1 cm; independent of all scene inputs"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       8923,
+       8921,
+       8924
+      ],
+      "bary": [
+       0.07153508854429291,
+       0.32638177321839534,
+       0.6020831382373117
+      ],
+      "offset_m": 0.0011599200398513321,
+      "patch_dist_m": 0.0023132121118889116,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "left_heel"
+     }
+    ],
+    "template_points": [
+     [
+      0.093224,
+      -1.296797,
+      -0.086267
+     ]
+    ],
+    "outward_normals": [
+     [
+      0.05938,
+      -0.99655,
+      -0.05803
+     ]
+    ],
+    "signed_distance_template_m": [
+     0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "right_instep": {
+   "id": "right_instep",
+   "side": "right",
+   "part": "instep",
+   "description": "instep: top of the right foot (dorsal midfoot) just in front of the ankle crease = the front of the ankle at ankle level; on the foot, moves rigidly with the ankle",
+   "usage": "a bar or roller over the front of the ankle / top of the foot (foot hooked under it); this registry has no separate distal-shin part: an ankle-level restraint uses instep",
+   "aliases": [
+    "ankle_front_r",
+    "dorsal_foot_r",
+    "front_of_ankle_r",
+    "instep_ankle_r",
+    "right_ankle_front",
+    "right_dorsal_foot",
+    "right_front_of_ankle",
+    "right_instep_ankle"
+   ],
+   "routing": {
+    "limb": "right_leg",
+    "ik_role": "endpoint",
+    "station_m": 0.0,
+    "distal_joint": "right_ankle"
+   },
+   "patch": {
+    "vertices": [
+     8583,
+     8647,
+     8582,
+     8648,
+     8618,
+     8580,
+     8649,
+     8574,
+     8614,
+     8615,
+     8619,
+     8613,
+     8616,
+     8612,
+     8592,
+     8590,
+     8588,
+     8594
+    ],
+    "faces": [
+     8215,
+     8216,
+     8233,
+     8234,
+     8235,
+     8236,
+     8237,
+     8238,
+     8239,
+     8256,
+     8257,
+     8258,
+     8284,
+     8285,
+     8286,
+     8352,
+     18738,
+     18739,
+     18744,
+     18745,
+     18746,
+     18756,
+     18757,
+     18758,
+     18759,
+     18761,
+     18766,
+     18779,
+     18780,
+     18781,
+     18782,
+     18807,
+     18808,
+     18874
+    ],
+    "template_center": [
+     -0.11418698728084564,
+     -1.3031662702560425,
+     0.025502922013401985
+    ],
+    "template_normal": [
+     -0.3028767704963684,
+     0.8576172590255737,
+     0.41564202308654785
+    ],
+    "definition": "right dorsal midfoot"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       8614,
+       8648,
+       8647
+      ],
+      "bary": [
+       0.4375388764563489,
+       0.09342798694396327,
+       0.4690331365996878
+      ],
+      "offset_m": 0.004946962059332979,
+      "patch_dist_m": 0.011262821537170207,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "right_instep"
+     }
+    ],
+    "template_points": [
+     [
+      -0.114912,
+      -1.244538,
+      0.018905
+     ]
+    ],
+    "outward_normals": [
+     [
+      -0.34775,
+      0.78475,
+      0.51307
+     ]
+    ],
+    "signed_distance_template_m": [
+     -0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "right_calf": {
+   "id": "right_calf",
+   "side": "right",
+   "part": "calf",
+   "description": "calf: posterior right lower leg over the calf muscle belly, at MID-SHANK 0.29 m above the ankle joint (NOT at the ankle or heel)",
+   "usage": "back of the mid lower leg on a surface or bar below / behind the shank",
+   "aliases": [
+    "calf_mid_posterior_r",
+    "calf_posterior_r",
+    "right_calf_mid_posterior",
+    "right_calf_posterior"
+   ],
+   "routing": {
+    "limb": "right_leg",
+    "ik_role": "endpoint",
+    "station_m": 0.2925,
+    "distal_joint": "right_ankle"
+   },
+   "patch": {
+    "vertices": [
+     6842,
+     6484,
+     6574,
+     6483,
+     6844,
+     6481,
+     6572,
+     6482,
+     6902,
+     6846,
+     6847,
+     6904,
+     6845,
+     6472,
+     6573,
+     6499,
+     6471,
+     6843
+    ],
+    "faces": [
+     6100,
+     6103,
+     6147,
+     6316,
+     6318,
+     6319,
+     6320,
+     6372,
+     7961,
+     7968,
+     7969,
+     7975,
+     7984,
+     7994,
+     7995,
+     8487,
+     8532,
+     8534,
+     16631,
+     16675,
+     16846,
+     16847,
+     16848,
+     16900,
+     18485,
+     18492,
+     18493,
+     18496,
+     18499,
+     18508,
+     18996,
+     19009,
+     19010,
+     19054
+    ],
+    "template_center": [
+     -0.09824173152446747,
+     -0.9889733791351318,
+     -0.10308633744716644
+    ],
+    "template_normal": [
+     0.12176597118377686,
+     0.08855386823415756,
+     -0.9886006712913513
+    ],
+    "definition": "right posterior lower-leg skin"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       6842,
+       6574,
+       6484
+      ],
+      "bary": [
+       0.5172933176055177,
+       0.01938329610801377,
+       0.4633233862864686
+      ],
+      "offset_m": 0.008898811676793107,
+      "patch_dist_m": 0.018964877437765596,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "right_calf"
+     }
+    ],
+    "template_points": [
+     [
+      -0.094839,
+      -0.947616,
+      -0.114301
+     ]
+    ],
+    "outward_normals": [
+     [
+      0.14403,
+      0.12564,
+      -0.98156
+     ]
+    ],
+    "signed_distance_template_m": [
+     0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "right_gluteal": {
+   "id": "right_gluteal",
+   "side": "right",
+   "part": "gluteal",
+   "description": "right buttock: posterior skin over the right ischial tuberosity (sit bone)",
+   "usage": "one-sided sitting / leaning on one buttock; for normal sitting use the bilateral gluteal",
+   "aliases": [
+    "buttock_r",
+    "gluteal_side_r",
+    "right_buttock",
+    "right_gluteal_side"
+   ],
+   "routing": {
+    "limb": "pelvis",
+    "ik_role": "pelvis",
+    "station_m": null,
+    "distal_joint": null
+   },
+   "patch": {
+    "vertices": [
+     6225,
+     6224,
+     6229,
+     6230,
+     8360,
+     6223,
+     6262,
+     6618,
+     8359,
+     6226,
+     6274,
+     8361,
+     8367,
+     8355,
+     6228,
+     8353,
+     6244,
+     6261
+    ],
+    "faces": [
+     6007,
+     6008,
+     6018,
+     6167,
+     6350,
+     6384,
+     7899,
+     7902,
+     7903,
+     7908,
+     7912,
+     7921,
+     7922,
+     8021,
+     8448,
+     8521,
+     8522,
+     16535,
+     16536,
+     16546,
+     16695,
+     16878,
+     17053,
+     18426,
+     18427,
+     18432,
+     18439,
+     18445,
+     18446,
+     18970,
+     18971,
+     18986,
+     19043,
+     19044
+    ],
+    "template_center": [
+     -0.08929885923862457,
+     -0.5200778841972351,
+     -0.11184801161289215
+    ],
+    "template_normal": [
+     -0.16121748089790344,
+     -0.4707944393157959,
+     -0.8673877716064453
+    ],
+    "definition": "right posterior buttock skin"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       6225,
+       6224,
+       6230
+      ],
+      "bary": [
+       0.13264621169504054,
+       0.7811785882862707,
+       0.08617520001868871
+      ],
+      "offset_m": 0.00839402386760243,
+      "patch_dist_m": 0.0036964227281910656,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "right_gluteal"
+     }
+    ],
+    "template_points": [
+     [
+      -0.092762,
+      -0.505699,
+      -0.118944
+     ]
+    ],
+    "outward_normals": [
+     [
+      -0.01905,
+      -0.60693,
+      -0.79453
+     ]
+    ],
+    "signed_distance_template_m": [
+     0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   },
+   "position_constraint": "body_surface_to_target",
+   "contact_surface": {
+    "mapping": "../align3d/body_contact_surfaces.json",
+    "feature": "right_gluteal",
+    "version": "body_contact_surface_v1"
+   }
+  },
+  "right_sole": {
+   "id": "right_sole",
+   "side": "right",
+   "part": "sole",
+   "description": "sole centre: plantar forefoot of the right foot under the metatarsal heads (ball of the foot) (on the foot, moves rigidly with the ankle)",
+   "usage": "standing, walking, pushing against a surface with the foot; a flat whole-foot plant also uses the sole id (heel is a separate part)",
+   "aliases": [
+    "ball_of_foot_r",
+    "foot_r",
+    "forefoot_r",
+    "right_ball_of_foot",
+    "right_foot",
+    "right_forefoot",
+    "right_sole_center",
+    "right_sole_centre",
+    "sole_center_r",
+    "sole_centre_r"
+   ],
+   "routing": {
+    "limb": "right_leg",
+    "ik_role": "endpoint",
+    "station_m": 0.0,
+    "distal_joint": "right_ankle"
+   },
+   "patch": {
+    "vertices": [
+     8485,
+     8488,
+     8500,
+     8510,
+     8511,
+     8544,
+     8545,
+     8600,
+     8601,
+     8602,
+     8603,
+     8606,
+     8607,
+     8608,
+     8609
+    ],
+    "faces": [
+     8100,
+     8108,
+     8123,
+     8133,
+     8138,
+     8227,
+     8229,
+     8230,
+     8231,
+     8295,
+     8296,
+     8297,
+     8333,
+     8334,
+     18646,
+     18648,
+     18697,
+     18703,
+     18749,
+     18750,
+     18752,
+     18753,
+     18855,
+     18856,
+     18857,
+     18858
+    ],
+    "template_center": [
+     -0.10226528346538544,
+     -1.357630968093872,
+     0.09241127967834473
+    ],
+    "template_normal": [
+     0.08341596275568008,
+     -0.996476411819458,
+     -0.008749011904001236
+    ],
+    "definition": "right plantar forefoot centre",
+    "selection": "Existing canonical five-point patch definition"
+   },
+   "contact_point": {
+    "mode": "centroid",
+    "skin_points": [],
+    "template_points": [
+     [
+      -0.101492,
+      -1.30072,
+      0.080043
+     ]
+    ],
+    "outward_normals": [
+     [
+      0.09926,
+      -0.99483,
+      -0.02125
+     ]
+    ],
+    "signed_distance_template_m": [
+     -0.00017
+    ],
+    "method": "patch centroid (palm / sole / fingertip contact point)"
+   }
+  },
+  "right_heel": {
+   "id": "right_heel",
+   "side": "right",
+   "part": "heel",
+   "description": "plantar heel pad of the right foot, under the heel bone, behind the ankle; faces DOWN (on the foot, moves rigidly with the ankle)",
+   "usage": "heel strike, heel-down support, heel resting on a surface",
+   "aliases": [
+    "heel_pad_r",
+    "plantar_heel_r",
+    "right_heel_pad",
+    "right_plantar_heel"
+   ],
+   "routing": {
+    "limb": "right_leg",
+    "ik_role": "endpoint",
+    "station_m": 0.0,
+    "distal_joint": "right_ankle"
+   },
+   "patch": {
+    "vertices": [
+     8709,
+     8712,
+     8711,
+     8715,
+     8710,
+     8676,
+     8708,
+     8716,
+     8714,
+     8713,
+     8677,
+     8706,
+     8703,
+     8675,
+     8707,
+     8704,
+     8702,
+     8705
+    ],
+    "faces": [
+     8281,
+     8321,
+     8322,
+     8323,
+     8324,
+     8325,
+     8326,
+     8327,
+     8328,
+     8329,
+     8330,
+     8331,
+     8558,
+     8559,
+     8560,
+     8561,
+     8562,
+     18803,
+     18840,
+     18841,
+     18845,
+     18846,
+     18847,
+     18848,
+     18849,
+     18850,
+     18851,
+     18852,
+     18853,
+     18854,
+     19081,
+     19082,
+     19083,
+     19084
+    ],
+    "template_center": [
+     -0.09551867097616196,
+     -1.3536410331726074,
+     -0.08215950429439545
+    ],
+    "template_normal": [
+     0.05498316138982773,
+     -0.9924103617668152,
+     -0.10999315977096558
+    ],
+    "definition": "Plantar hindfoot, downward template normal, posterior to ankle Z + 1 cm; independent of all scene inputs"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       8712,
+       8711,
+       8713
+      ],
+      "bary": [
+       0.8494125449747917,
+       0.12104637211009579,
+       0.029541082915112444
+      ],
+      "offset_m": 0.0007277623676633239,
+      "patch_dist_m": 0.0011103055414903066,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "right_heel"
+     }
+    ],
+    "template_points": [
+     [
+      -0.095856,
+      -1.29666,
+      -0.085805
+     ]
+    ],
+    "outward_normals": [
+     [
+      -0.09165,
+      -0.99393,
+      -0.06087
+     ]
+    ],
+    "signed_distance_template_m": [
+     -0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "left_palm": {
+   "id": "left_palm",
+   "side": "left",
+   "part": "palm",
+   "description": "palm centre: palmar skin of the left hand between the thenar and hypothenar eminences, proximal to the finger bases (on the hand, moves rigidly with the wrist)",
+   "usage": "grasping, pushing or leaning on the hand; fingers wrapping an object still use the palm id",
+   "aliases": [
+    "hand_l",
+    "left_hand",
+    "left_palm_center",
+    "left_palm_centre",
+    "left_palmar hand",
+    "palm_center_l",
+    "palm_centre_l",
+    "palmar hand_l"
+   ],
+   "routing": {
+    "limb": "left_arm",
+    "ik_role": "endpoint",
+    "station_m": 0.0,
+    "distal_joint": "left_wrist"
+   },
+   "patch": {
+    "vertices": [
+     4598,
+     4665,
+     4666,
+     4691,
+     4794,
+     4851,
+     4852,
+     4853,
+     4879,
+     5394
+    ],
+    "faces": [
+     3328,
+     3357,
+     3670,
+     3672,
+     3747,
+     4074,
+     4783,
+     4788,
+     14202,
+     14210,
+     14606,
+     15222,
+     15314,
+     15319
+    ],
+    "template_center": [
+     0.7644610404968262,
+     0.013880042359232903,
+     -0.07780064642429352
+    ],
+    "template_normal": [
+     0.2039177566766739,
+     -0.9668436646461487,
+     0.15372347831726074
+    ],
+    "definition": "left palmar skin centre",
+    "selection": "Existing canonical five-point patch definition"
+   },
+   "contact_point": {
+    "mode": "centroid",
+    "skin_points": [],
+    "template_points": [
+     [
+      0.722094,
+      0.013696,
+      -0.072981
+     ]
+    ],
+    "outward_normals": [
+     [
+      0.16729,
+      -0.97106,
+      0.17046
+     ]
+    ],
+    "signed_distance_template_m": [
+     0.00248
+    ],
+    "method": "patch centroid (palm / sole / fingertip contact point)"
+   }
+  },
+  "right_palm": {
+   "id": "right_palm",
+   "side": "right",
+   "part": "palm",
+   "description": "palm centre: palmar skin of the right hand between the thenar and hypothenar eminences, proximal to the finger bases (on the hand, moves rigidly with the wrist)",
+   "usage": "grasping, pushing or leaning on the hand; fingers wrapping an object still use the palm id",
+   "aliases": [
+    "hand_r",
+    "palm_center_r",
+    "palm_centre_r",
+    "palmar hand_r",
+    "right_hand",
+    "right_palm_center",
+    "right_palm_centre",
+    "right_palmar hand"
+   ],
+   "routing": {
+    "limb": "right_arm",
+    "ik_role": "endpoint",
+    "station_m": 0.0,
+    "distal_joint": "right_wrist"
+   },
+   "patch": {
+    "vertices": [
+     7334,
+     7355,
+     7402,
+     7427,
+     7530,
+     7587,
+     7588,
+     7589,
+     7615,
+     8128
+    ],
+    "faces": [
+     6802,
+     7425,
+     7435,
+     7436,
+     7439,
+     7456,
+     7457,
+     7460,
+     7461,
+     17329,
+     17330,
+     17950,
+     17959,
+     17960,
+     17961,
+     17980
+    ],
+    "template_center": [
+     -0.7622359991073608,
+     0.014000269584357738,
+     -0.07455461472272873
+    ],
+    "template_normal": [
+     -0.22492216527462006,
+     -0.970306932926178,
+     0.0889638364315033
+    ],
+    "definition": "right palmar skin centre",
+    "selection": "Existing canonical five-point patch definition"
+   },
+   "contact_point": {
+    "mode": "centroid",
+    "skin_points": [],
+    "template_points": [
+     [
+      -0.719947,
+      0.013987,
+      -0.070013
+     ]
+    ],
+    "outward_normals": [
+     [
+      -0.18776,
+      -0.97653,
+      0.1055
+     ]
+    ],
+    "signed_distance_template_m": [
+     0.00287
+    ],
+    "method": "patch centroid (palm / sole / fingertip contact point)"
+   }
+  },
+  "left_knee_surface": {
+   "id": "left_knee_surface",
+   "side": "left",
+   "part": "knee_surface",
+   "description": "front of the left knee: skin over the kneecap (patella), the anterior knee surface, not the knee joint centre",
+   "usage": "kneeling on a surface, the knee pressing on a surface",
+   "aliases": [
+    "anterior_knee_l",
+    "knee_front_l",
+    "knee_l",
+    "left_anterior_knee",
+    "left_knee",
+    "left_knee_front",
+    "left_patella",
+    "patella_l"
+   ],
+   "routing": {
+    "limb": "left_leg",
+    "ik_role": "mid",
+    "station_m": null,
+    "distal_joint": "left_ankle"
+   },
+   "patch": {
+    "vertices": [
+     3674,
+     3675,
+     3641,
+     3642,
+     3661,
+     3673,
+     3676,
+     3685,
+     3684,
+     3800,
+     3677,
+     3662,
+     3648,
+     3649,
+     9020,
+     3678,
+     3660,
+     8936
+    ],
+    "faces": [
+     2075,
+     2309,
+     3074,
+     4535,
+     4574,
+     4578,
+     4603,
+     4686,
+     4709,
+     4710,
+     4713,
+     4885,
+     4995,
+     5064,
+     5065,
+     5395,
+     5779,
+     5901,
+     12616,
+     13608,
+     13797,
+     15105,
+     15217,
+     15240,
+     15241,
+     15244,
+     15416,
+     15526,
+     15594,
+     15595,
+     15599,
+     15924,
+     16307,
+     16429
+    ],
+    "template_center": [
+     0.11080196499824524,
+     -0.8656406998634338,
+     0.03128290921449661
+    ],
+    "template_normal": [
+     0.33422499895095825,
+     -0.3099232316017151,
+     0.8900793194770813
+    ],
+    "definition": "left anterior skin over the knee; NOT knee joint centre",
+    "selection": "18 nearest template vertices after skin-weight, normal and anatomical-side filtering; no scene inputs"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       3673,
+       3676,
+       3675
+      ],
+      "bary": [
+       0.25622104746154073,
+       0.10933439909495321,
+       0.634444553443506
+      ],
+      "offset_m": 0.008616178219911971,
+      "patch_dist_m": 0.012321103078835152,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "left_knee_surface"
+     }
+    ],
+    "template_points": [
+     [
+      0.11187,
+      -0.831897,
+      0.034483
+     ]
+    ],
+    "outward_normals": [
+     [
+      0.32958,
+      -0.3891,
+      0.86022
+     ]
+    ],
+    "signed_distance_template_m": [
+     -0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "left_shin_surface": {
+   "id": "left_shin_surface",
+   "side": "left",
+   "part": "shin_surface",
+   "description": "shin: anterior left lower leg at MID-SHANK, 0.28 m above the ankle joint (NOT at the ankle: an ankle-level contact is the instep)",
+   "usage": "front of the mid lower leg against a surface or edge",
+   "aliases": [
+    "anterior_shin_l",
+    "left_anterior_shin",
+    "left_shin",
+    "left_shin_mid_anterior",
+    "shin_l",
+    "shin_mid_anterior_l"
+   ],
+   "routing": {
+    "limb": "left_leg",
+    "ik_role": "endpoint",
+    "station_m": 0.2804,
+    "distal_joint": "left_ankle"
+   },
+   "patch": {
+    "vertices": [
+     3733,
+     3732,
+     3731,
+     3730,
+     4001,
+     3810,
+     3809,
+     3729,
+     3701,
+     3728,
+     3704,
+     3705,
+     3811,
+     3788,
+     3784,
+     4003,
+     4104,
+     3812
+    ],
+    "faces": [
+     2027,
+     2068,
+     2139,
+     3184,
+     3391,
+     4103,
+     4156,
+     4184,
+     4187,
+     4281,
+     4349,
+     4430,
+     4434,
+     4659,
+     4998,
+     5005,
+     5273,
+     12569,
+     12609,
+     13718,
+     14635,
+     14649,
+     14688,
+     14716,
+     14719,
+     14880,
+     14961,
+     14965,
+     15056,
+     15190,
+     15529,
+     15536,
+     15802,
+     16242
+    ],
+    "template_center": [
+     0.10722921043634415,
+     -1.0045208930969238,
+     -0.004321792162954807
+    ],
+    "template_normal": [
+     -0.06750357151031494,
+     -0.14542143046855927,
+     0.9870642423629761
+    ],
+    "definition": "left anterior lower-leg skin",
+    "selection": "18 nearest template vertices after skin-weight, normal and anatomical-side filtering; no scene inputs"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       3731,
+       3733,
+       3732
+      ],
+      "bary": [
+       0.09989209248805181,
+       0.4418945587120983,
+       0.4582133487998498
+      ],
+      "offset_m": 0.00951774034505061,
+      "patch_dist_m": 0.015124197871354321,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "left_shin_surface"
+     }
+    ],
+    "template_points": [
+     [
+      0.104468,
+      -0.965177,
+      0.000392
+     ]
+    ],
+    "outward_normals": [
+     [
+      0.00711,
+      -0.13572,
+      0.99072
+     ]
+    ],
+    "signed_distance_template_m": [
+     -0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "left_elbow_surface": {
+   "id": "left_elbow_surface",
+   "side": "left",
+   "part": "elbow_surface",
+   "description": "back of the left elbow: skin over the olecranon (posterior elbow), not the elbow joint centre",
+   "usage": "leaning on the elbow / propping the upper body on an elbow",
+   "aliases": [
+    "elbow_l",
+    "elbow_posterior_l",
+    "left_elbow",
+    "left_elbow_posterior",
+    "left_olecranon",
+    "olecranon_l"
+   ],
+   "routing": {
+    "limb": "left_arm",
+    "ik_role": "mid",
+    "station_m": null,
+    "distal_joint": "left_wrist"
+   },
+   "patch": {
+    "vertices": [
+     4369,
+     4383,
+     4371,
+     4384,
+     4385,
+     4518,
+     4295,
+     4370,
+     4374,
+     4341,
+     4274,
+     4344,
+     4304,
+     4264,
+     4290,
+     4303,
+     4257,
+     4293
+    ],
+    "faces": [
+     3239,
+     3244,
+     3299,
+     3372,
+     3406,
+     3438,
+     3949,
+     3959,
+     3961,
+     3968,
+     4026,
+     4028,
+     4062,
+     4178,
+     4477,
+     4520,
+     4614,
+     4620,
+     5585,
+     13773,
+     13778,
+     13833,
+     13875,
+     13906,
+     13939,
+     14481,
+     14493,
+     14558,
+     14560,
+     14594,
+     14607,
+     14710,
+     15145,
+     15151
+    ],
+    "template_center": [
+     0.4393373131752014,
+     0.01503075659275055,
+     -0.09218056499958038
+    ],
+    "template_normal": [
+     -0.14970695972442627,
+     -0.5400970578193665,
+     -0.8281805515289307
+    ],
+    "definition": "left posterior skin over the elbow; NOT elbow joint centre",
+    "selection": "18 nearest template vertices after skin-weight, normal and anatomical-side filtering; no scene inputs"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       4371,
+       4369,
+       4383
+      ],
+      "bary": [
+       0.053339228861058574,
+       0.29365843937688685,
+       0.6530023317620546
+      ],
+      "offset_m": 0.0018277517681321179,
+      "patch_dist_m": 0.004391116792154672,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "left_elbow_surface"
+     }
+    ],
+    "template_points": [
+     [
+      0.414748,
+      0.0145,
+      -0.085996
+     ]
+    ],
+    "outward_normals": [
+     [
+      -0.20534,
+      -0.6766,
+      -0.70714
+     ]
+    ],
+    "signed_distance_template_m": [
+     0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "left_thigh_surface": {
+   "id": "left_thigh_surface",
+   "side": "left",
+   "part": "thigh_surface",
+   "description": "back of the left thigh: posterior thigh skin at mid-thigh (about halfway between hip and knee)",
+   "usage": "sitting (together with gluteal), back of the thigh resting on an edge or surface",
+   "aliases": [
+    "hamstring_l",
+    "left_hamstring",
+    "left_posterior_thigh",
+    "left_thigh_posterior",
+    "posterior_thigh_l",
+    "thigh_posterior_l"
+   ],
+   "routing": {
+    "limb": "pelvis",
+    "ik_role": "pelvis",
+    "station_m": null,
+    "distal_joint": null
+   },
+   "patch": {
+    "vertices": [
+     4092,
+     4093,
+     4096,
+     4095,
+     4091,
+     4094,
+     3617,
+     3602,
+     3618,
+     3599,
+     3592,
+     3596,
+     3615,
+     3530,
+     3623,
+     3597,
+     3533,
+     3614
+    ],
+    "faces": [
+     1620,
+     3172,
+     3173,
+     3174,
+     3386,
+     4058,
+     4070,
+     4088,
+     4669,
+     4847,
+     4954,
+     4991,
+     5248,
+     5296,
+     5307,
+     5369,
+     5735,
+     5820,
+     12164,
+     13706,
+     13707,
+     14588,
+     14590,
+     14602,
+     14620,
+     15200,
+     15378,
+     15417,
+     15485,
+     15816,
+     15825,
+     16263,
+     16314,
+     16348
+    ],
+    "template_center": [
+     0.09350582957267761,
+     -0.6651358008384705,
+     -0.08039369434118271
+    ],
+    "template_normal": [
+     0.06694164127111435,
+     -0.08224819600582123,
+     -0.9943611025810242
+    ],
+    "definition": "left posterior thigh skin",
+    "selection": "18 nearest template vertices after skin-weight, normal and anatomical-side filtering; no scene inputs"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       4092,
+       4093,
+       4096
+      ],
+      "bary": [
+       0.6990906744859939,
+       0.12957689326376062,
+       0.17133243225024544
+      ],
+      "offset_m": 0.009064659777694196,
+      "patch_dist_m": 0.009363489753532617,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "left_thigh_surface"
+     }
+    ],
+    "template_points": [
+     [
+      0.094759,
+      -0.639487,
+      -0.089306
+     ]
+    ],
+    "outward_normals": [
+     [
+      0.16224,
+      0.00254,
+      -0.98675
+     ]
+    ],
+    "signed_distance_template_m": [
+     0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "right_knee_surface": {
+   "id": "right_knee_surface",
+   "side": "right",
+   "part": "knee_surface",
+   "description": "front of the right knee: skin over the kneecap (patella), the anterior knee surface, not the knee joint centre",
+   "usage": "kneeling on a surface, the knee pressing on a surface",
+   "aliases": [
+    "anterior_knee_r",
+    "knee_front_r",
+    "knee_r",
+    "patella_r",
+    "right_anterior_knee",
+    "right_knee",
+    "right_knee_front",
+    "right_patella"
+   ],
+   "routing": {
+    "limb": "right_leg",
+    "ik_role": "mid",
+    "station_m": null,
+    "distal_joint": "right_ankle"
+   },
+   "patch": {
+    "vertices": [
+     6435,
+     6434,
+     6436,
+     6437,
+     6402,
+     6422,
+     6403,
+     6423,
+     6409,
+     6410,
+     6446,
+     6438,
+     6558,
+     6564,
+     6408,
+     6439,
+     6445,
+     6411
+    ],
+    "faces": [
+     6070,
+     6072,
+     6077,
+     6084,
+     6085,
+     6089,
+     6132,
+     6138,
+     6250,
+     6306,
+     8362,
+     8373,
+     8374,
+     8375,
+     8379,
+     8399,
+     8400,
+     8401,
+     8402,
+     16600,
+     16612,
+     16613,
+     16617,
+     16660,
+     16751,
+     16834,
+     18887,
+     18895,
+     18896,
+     18901,
+     18922,
+     18923,
+     18924,
+     18940
+    ],
+    "template_center": [
+     -0.10222198814153671,
+     -0.8608181476593018,
+     0.031020084396004677
+    ],
+    "template_normal": [
+     -0.15568029880523682,
+     -0.32861948013305664,
+     0.931543231010437
+    ],
+    "definition": "right anterior skin over the knee; NOT knee joint centre",
+    "selection": "18 nearest template vertices after skin-weight, normal and anatomical-side filtering; no scene inputs"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       6434,
+       6436,
+       6437
+      ],
+      "bary": [
+       0.39285046304963595,
+       0.2762168020615315,
+       0.3309327348888326
+      ],
+      "offset_m": 0.013365575888863576,
+      "patch_dist_m": 0.012574901892503189,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "right_knee_surface"
+     }
+    ],
+    "template_points": [
+     [
+      -0.102596,
+      -0.829144,
+      0.039284
+     ]
+    ],
+    "outward_normals": [
+     [
+      -0.3295,
+      -0.38909,
+      0.86026
+     ]
+    ],
+    "signed_distance_template_m": [
+     0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "right_shin_surface": {
+   "id": "right_shin_surface",
+   "side": "right",
+   "part": "shin_surface",
+   "description": "shin: anterior right lower leg at MID-SHANK, 0.29 m above the ankle joint (NOT at the ankle: an ankle-level contact is the instep)",
+   "usage": "front of the mid lower leg against a surface or edge",
+   "aliases": [
+    "anterior_shin_r",
+    "right_anterior_shin",
+    "right_shin",
+    "right_shin_mid_anterior",
+    "shin_mid_anterior_r",
+    "shin_r"
+   ],
+   "routing": {
+    "limb": "right_leg",
+    "ik_role": "endpoint",
+    "station_m": 0.2918,
+    "distal_joint": "right_ankle"
+   },
+   "patch": {
+    "vertices": [
+     6494,
+     6493,
+     6567,
+     6749,
+     6492,
+     6491,
+     6566,
+     6568,
+     6542,
+     6546,
+     6462,
+     6465,
+     6490,
+     6750,
+     6489,
+     6466,
+     6569,
+     6544
+    ],
+    "faces": [
+     6105,
+     6106,
+     6126,
+     6143,
+     6144,
+     6254,
+     6317,
+     7963,
+     7964,
+     7965,
+     7966,
+     7967,
+     7971,
+     7973,
+     7978,
+     7979,
+     7983,
+     16626,
+     16633,
+     16634,
+     16671,
+     16672,
+     16781,
+     16782,
+     16845,
+     18487,
+     18488,
+     18490,
+     18491,
+     18497,
+     18502,
+     18503,
+     18507,
+     18517
+    ],
+    "template_center": [
+     -0.10215607285499573,
+     -0.9988977909088135,
+     -0.0043501099571585655
+    ],
+    "template_normal": [
+     0.17613866925239563,
+     -0.1422649323940277,
+     0.9740306735038757
+    ],
+    "definition": "right anterior lower-leg skin",
+    "selection": "18 nearest template vertices after skin-weight, normal and anatomical-side filtering; no scene inputs"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       6494,
+       6493,
+       6749
+      ],
+      "bary": [
+       0.7095099324534823,
+       0.17232318791979787,
+       0.11816687962671993
+      ],
+      "offset_m": 0.008689159668680356,
+      "patch_dist_m": 0.009760885294685741,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "right_shin_surface"
+     }
+    ],
+    "template_points": [
+     [
+      -0.098415,
+      -0.959721,
+      -0.000316
+     ]
+    ],
+    "outward_normals": [
+     [
+      0.44843,
+      -0.14844,
+      0.88141
+     ]
+    ],
+    "signed_distance_template_m": [
+     0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "right_elbow_surface": {
+   "id": "right_elbow_surface",
+   "side": "right",
+   "part": "elbow_surface",
+   "description": "back of the right elbow: skin over the olecranon (posterior elbow), not the elbow joint centre",
+   "usage": "leaning on the elbow / propping the upper body on an elbow",
+   "aliases": [
+    "elbow_posterior_r",
+    "elbow_r",
+    "olecranon_r",
+    "right_elbow",
+    "right_elbow_posterior",
+    "right_olecranon"
+   ],
+   "routing": {
+    "limb": "right_arm",
+    "ik_role": "mid",
+    "station_m": null,
+    "distal_joint": "right_wrist"
+   },
+   "patch": {
+    "vertices": [
+     7260,
+     7259,
+     7034,
+     7031,
+     7078,
+     7076,
+     7070,
+     7075,
+     7033,
+     7032,
+     6995,
+     7077,
+     7017,
+     7079,
+     7110,
+     6994,
+     7254,
+     7080
+    ],
+    "faces": [
+     6421,
+     6444,
+     6445,
+     6466,
+     6625,
+     6631,
+     6633,
+     6634,
+     6635,
+     6636,
+     7830,
+     7831,
+     7836,
+     7846,
+     7847,
+     7848,
+     16939,
+     16949,
+     16971,
+     16973,
+     16994,
+     17153,
+     17159,
+     17160,
+     17161,
+     17162,
+     17163,
+     18343,
+     18355,
+     18356,
+     18360,
+     18370,
+     18371,
+     18372
+    ],
+    "template_center": [
+     -0.44142043590545654,
+     0.04613325372338295,
+     -0.0952504426240921
+    ],
+    "template_normal": [
+     0.10350605845451355,
+     0.3225509226322174,
+     -0.9408758878707886
+    ],
+    "definition": "right posterior skin over the elbow; NOT elbow joint centre",
+    "selection": "18 nearest template vertices after skin-weight, normal and anatomical-side filtering; no scene inputs"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       7031,
+       7033,
+       7034
+      ],
+      "bary": [
+       0.8090666972763241,
+       0.0071628323313079716,
+       0.183770470392368
+      ],
+      "offset_m": 0.0019317218650663922,
+      "patch_dist_m": 0.0014030709008071545,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "right_elbow_surface"
+     }
+    ],
+    "template_points": [
+     [
+      -0.417425,
+      0.046008,
+      -0.089623
+     ]
+    ],
+    "outward_normals": [
+     [
+      0.20118,
+      0.31388,
+      -0.9279
+     ]
+    ],
+    "signed_distance_template_m": [
+     0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "right_thigh_surface": {
+   "id": "right_thigh_surface",
+   "side": "right",
+   "part": "thigh_surface",
+   "description": "back of the right thigh: posterior thigh skin at mid-thigh (about halfway between hip and knee)",
+   "usage": "sitting (together with gluteal), back of the thigh resting on an edge or surface",
+   "aliases": [
+    "hamstring_r",
+    "posterior_thigh_r",
+    "right_hamstring",
+    "right_posterior_thigh",
+    "right_thigh_posterior",
+    "thigh_posterior_r"
+   ],
+   "routing": {
+    "limb": "pelvis",
+    "ik_role": "pelvis",
+    "station_m": null,
+    "distal_joint": null
+   },
+   "patch": {
+    "vertices": [
+     6836,
+     6835,
+     6837,
+     6838,
+     6840,
+     6839,
+     6357,
+     6379,
+     6378,
+     6384,
+     6358,
+     6291,
+     6376,
+     6363,
+     6360,
+     6356,
+     6353,
+     6385
+    ],
+    "faces": [
+     6055,
+     6056,
+     6064,
+     6301,
+     6302,
+     6338,
+     7941,
+     7950,
+     7952,
+     7953,
+     7954,
+     7955,
+     7959,
+     8453,
+     8472,
+     8530,
+     8531,
+     16583,
+     16591,
+     16829,
+     16830,
+     16832,
+     16866,
+     18465,
+     18476,
+     18477,
+     18478,
+     18479,
+     18482,
+     18483,
+     18974,
+     18994,
+     19052,
+     19053
+    ],
+    "template_center": [
+     -0.08069218695163727,
+     -0.6681032180786133,
+     -0.07835166901350021
+    ],
+    "template_normal": [
+     0.12855640053749084,
+     -0.0905991792678833,
+     -0.9875550270080566
+    ],
+    "definition": "right posterior thigh skin",
+    "selection": "18 nearest template vertices after skin-weight, normal and anatomical-side filtering; no scene inputs"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       6835,
+       6836,
+       6837
+      ],
+      "bary": [
+       0.3607131605529632,
+       0.47418664225281176,
+       0.16510019719422495
+      ],
+      "offset_m": 0.010285974424042919,
+      "patch_dist_m": 0.012091614712032255,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "right_thigh_surface"
+     }
+    ],
+    "template_points": [
+     [
+      -0.079862,
+      -0.642367,
+      -0.08836
+     ]
+    ],
+    "outward_normals": [
+     [
+      0.17014,
+      -0.03269,
+      -0.98488
+     ]
+    ],
+    "signed_distance_template_m": [
+     -0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "gluteal": {
+   "id": "gluteal",
+   "side": "bilateral",
+   "part": "gluteal",
+   "description": "both buttocks (bilateral group of left_gluteal + right_gluteal): the seat contact; contact point = one skin point per cheek (lower cheek onto the support plane, their mean tangentially)",
+   "usage": "sitting on a surface; lying with the pelvis on a surface",
+   "aliases": [
+    "buttocks",
+    "gluteal_bilateral",
+    "ischial",
+    "seat"
+   ],
+   "routing": {
+    "limb": "pelvis",
+    "ik_role": "pelvis",
+    "station_m": null,
+    "distal_joint": null
+   },
+   "patch": {
+    "vertices": [
+     3463,
+     5666,
+     3469,
+     3464,
+     5665,
+     3468,
+     3513,
+     3462,
+     5667,
+     5673,
+     3501,
+     3465,
+     3514,
+     5661,
+     5674,
+     3867,
+     5681,
+     5682,
+     6225,
+     6224,
+     6229,
+     6230,
+     8360,
+     6223,
+     6262,
+     6618,
+     8359,
+     6226,
+     6274,
+     8361,
+     8367,
+     8355,
+     6228,
+     8353,
+     6244,
+     6261
+    ],
+    "faces": [
+     1573,
+     3081,
+     3125,
+     4189,
+     4215,
+     4402,
+     4592,
+     4745,
+     4851,
+     4856,
+     4929,
+     5339,
+     5343,
+     5605,
+     5775,
+     5781,
+     6007,
+     6008,
+     6018,
+     6167,
+     6350,
+     6384,
+     7899,
+     7902,
+     7903,
+     7908,
+     7912,
+     7921,
+     7922,
+     8021,
+     8448,
+     8521,
+     8522,
+     12122,
+     13597,
+     13659,
+     13902,
+     13916,
+     14618,
+     14721,
+     14746,
+     14933,
+     15123,
+     15382,
+     15460,
+     15868,
+     15872,
+     15916,
+     16134,
+     16303,
+     16309,
+     16535,
+     16536,
+     16546,
+     16695,
+     16878,
+     17053,
+     18426,
+     18427,
+     18432,
+     18439,
+     18445,
+     18446,
+     18970,
+     18971,
+     18986,
+     19043,
+     19044
+    ],
+    "template_center": [
+     0.0024450926575809717,
+     -0.5136921405792236,
+     -0.11611829698085785
+    ],
+    "template_normal": [
+     0.041967764496803284,
+     -0.44159796833992004,
+     -0.8962310552597046
+    ],
+    "definition": "bilateral buttock skin centre",
+    "selection": "Union of left/right buttock patches"
+   },
+   "contact_point": {
+    "mode": "surface_pair",
+    "skin_points": [
+     {
+      "face": [
+       3463,
+       5666,
+       5665
+      ],
+      "bary": [
+       0.27737746239113636,
+       0.611416705754686,
+       0.11120583185417762
+      ],
+      "offset_m": 0.006744640242226137,
+      "patch_dist_m": 0.006591574739329607,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "left_gluteal"
+     },
+     {
+      "face": [
+       6225,
+       6224,
+       6230
+      ],
+      "bary": [
+       0.13264621169504054,
+       0.7811785882862707,
+       0.08617520001868871
+      ],
+      "offset_m": 0.00839402386760243,
+      "patch_dist_m": 0.0036964227281910656,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "right_gluteal"
+     }
+    ],
+    "template_points": [
+     [
+      0.097997,
+      -0.491606,
+      -0.126083
+     ],
+     [
+      -0.092762,
+      -0.505699,
+      -0.118944
+     ]
+    ],
+    "outward_normals": [
+     [
+      0.33662,
+      -0.453,
+      -0.82551
+     ],
+     [
+      -0.01905,
+      -0.60693,
+      -0.79453
+     ]
+    ],
+    "signed_distance_template_m": [
+     -0.0,
+     0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   },
+   "members": [
+    "left_gluteal",
+    "right_gluteal"
+   ],
+   "position_constraint": "body_surface_to_target",
+   "contact_surface": {
+    "mapping": "../align3d/body_contact_surfaces.json",
+    "feature": "gluteal",
+    "version": "body_contact_surface_v1"
+   }
+  },
+  "back": {
+   "id": "back",
+   "side": "midline",
+   "part": "back",
+   "description": "mid/upper back: posterior trunk skin over the thoracic spine at the level of the lower shoulder blades",
+   "usage": "lying on the back, leaning back against a surface",
+   "aliases": [
+    "mid_back",
+    "posterior_torso",
+    "thoracic_back",
+    "upper_back"
+   ],
+   "routing": {
+    "limb": "pelvis",
+    "ik_role": "pelvis",
+    "station_m": null,
+    "distal_joint": null
+   },
+   "patch": {
+    "vertices": [
+     5486,
+     5487,
+     5944,
+     3383,
+     6144,
+     3382,
+     5947,
+     6143,
+     5632,
+     8326,
+     5633,
+     8327,
+     5489,
+     5499,
+     3381,
+     3384,
+     6142,
+     6145
+    ],
+    "faces": [
+     3983,
+     3994,
+     4676,
+     5424,
+     5466,
+     5524,
+     5526,
+     5804,
+     5978,
+     7857,
+     7865,
+     7866,
+     8716,
+     8721,
+     8723,
+     8724,
+     8755,
+     14515,
+     14526,
+     15207,
+     15953,
+     15995,
+     16053,
+     16055,
+     16332,
+     16506,
+     16697,
+     18381,
+     18389,
+     18390,
+     19238,
+     19243,
+     19245,
+     19246
+    ],
+    "template_center": [
+     1.6101532764878357e-06,
+     -0.04916508495807648,
+     -0.13636042177677155
+    ],
+    "template_normal": [
+     4.038511178805493e-05,
+     -0.09628884494304657,
+     -0.9953534007072449
+    ],
+    "definition": "posterior trunk skin",
+    "selection": "18 nearest template vertices after skin-weight, normal and anatomical-side filtering; no scene inputs"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       5486,
+       6143,
+       5487
+      ],
+      "bary": [
+       0.6012848135000344,
+       3.094506846782922e-06,
+       0.3987120919931188
+      ],
+      "offset_m": -0.0014464571577280391,
+      "patch_dist_m": 0.008363887001580132,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "back"
+     }
+    ],
+    "template_points": [
+     [
+      -1e-06,
+      -0.049038,
+      -0.131032
+     ]
+    ],
+    "outward_normals": [
+     [
+      0.1181,
+      -0.12547,
+      -0.98504
+     ]
+    ],
+    "signed_distance_template_m": [
+     -0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   },
+   "position_constraint": "body_surface_to_target",
+   "contact_surface": {
+    "mapping": "../align3d/body_contact_surfaces.json",
+    "feature": "back",
+    "version": "body_contact_surface_v1"
+   }
+  },
+  "chest_surface": {
+   "id": "chest_surface",
+   "side": "midline",
+   "part": "chest_surface",
+   "description": "chest: anterior upper-trunk skin over the lower sternum",
+   "usage": "lying face down, leaning the chest on a surface",
+   "aliases": [
+    "anterior_chest",
+    "chest",
+    "sternum"
+   ],
+   "routing": {
+    "limb": "pelvis",
+    "ik_role": "pelvis",
+    "station_m": null,
+    "distal_joint": null
+   },
+   "patch": {
+    "vertices": [
+     5531,
+     5449,
+     5532,
+     8183,
+     5945,
+     5448,
+     8182,
+     5652,
+     8346,
+     3897,
+     5938,
+     6645,
+     3321,
+     6084,
+     5657,
+     8351,
+     3894,
+     6642
+    ],
+    "faces": [
+     4211,
+     4299,
+     4585,
+     4769,
+     5068,
+     5422,
+     5423,
+     5686,
+     5824,
+     6176,
+     7553,
+     7555,
+     7885,
+     7892,
+     7893,
+     7895,
+     8717,
+     8719,
+     14275,
+     14742,
+     14830,
+     15116,
+     15300,
+     15951,
+     15952,
+     16363,
+     18076,
+     18077,
+     18409,
+     18416,
+     18417,
+     19208,
+     19239,
+     19241
+    ],
+    "template_center": [
+     2.6265365704603028e-06,
+     -0.030755391344428062,
+     0.10342396050691605
+    ],
+    "template_normal": [
+     -5.251921902527101e-05,
+     0.22014766931533813,
+     0.9754665493965149
+    ],
+    "definition": "anterior upper-trunk skin",
+    "selection": "18 nearest template vertices after skin-weight, normal and anatomical-side filtering; no scene inputs"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       8183,
+       5531,
+       5945
+      ],
+      "bary": [
+       1.3147757037812458e-05,
+       0.5400428813021669,
+       0.45994397094079525
+      ],
+      "offset_m": -0.0015053247317967997,
+      "patch_dist_m": 0.009870117313224784,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "chest_surface"
+     }
+    ],
+    "template_points": [
+     [
+      2e-06,
+      -0.036487,
+      0.109273
+     ]
+    ],
+    "outward_normals": [
+     [
+      0.14418,
+      0.20114,
+      0.96889
+     ]
+    ],
+    "signed_distance_template_m": [
+     -0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "right_index_tip": {
+   "id": "right_index_tip",
+   "side": "right",
+   "part": "index_tip",
+   "description": "pad of the right index fingertip (on the hand, moves rigidly with the wrist)",
+   "usage": "pressing or pointing with the fingertip; NOT a grasp (grasp = palm)",
+   "aliases": [
+    "fingertip_r",
+    "index_fingertip_r",
+    "right_fingertip",
+    "right_index_fingertip"
+   ],
+   "routing": {
+    "limb": "right_arm",
+    "ik_role": "endpoint",
+    "station_m": 0.0,
+    "distal_joint": "right_wrist"
+   },
+   "patch": {
+    "vertices": [
+     7669
+    ],
+    "definition": "Existing canonical right index fingertip"
+   },
+   "contact_point": {
+    "mode": "centroid",
+    "skin_points": [],
+    "template_points": [
+     [
+      -0.852207,
+      0.028469,
+      -0.038674
+     ]
+    ],
+    "outward_normals": [
+     [
+      -0.9941,
+      -0.04706,
+      0.09768
+     ]
+    ],
+    "signed_distance_template_m": [
+     0.0
+    ],
+    "method": "patch centroid (palm / sole / fingertip contact point)"
+   }
+  },
+  "left_index_tip": {
+   "id": "left_index_tip",
+   "side": "left",
+   "part": "index_tip",
+   "description": "pad of the left index fingertip (on the hand, moves rigidly with the wrist)",
+   "usage": "pressing or pointing with the fingertip; NOT a grasp (grasp = palm)",
+   "aliases": [
+    "fingertip_l",
+    "index_fingertip_l",
+    "left_fingertip",
+    "left_index_fingertip"
+   ],
+   "routing": {
+    "limb": "left_arm",
+    "ik_role": "endpoint",
+    "station_m": 0.0,
+    "distal_joint": "left_wrist"
+   },
+   "patch": {
+    "vertices": [
+     4933
+    ],
+    "selection": "template vertex nearest to the x-mirror of right_index_tip vertex 7669"
+   },
+   "contact_point": {
+    "mode": "centroid",
+    "skin_points": [],
+    "template_points": [
+     [
+      0.852207,
+      0.028467,
+      -0.038678
+     ]
+    ],
+    "outward_normals": [
+     [
+      0.99412,
+      -0.04704,
+      0.09755
+     ]
+    ],
+    "signed_distance_template_m": [
+     0.0
+    ],
+    "method": "patch centroid (palm / sole / fingertip contact point)"
+   }
+  },
+  "left_forearm": {
+   "id": "left_forearm",
+   "side": "left",
+   "part": "forearm",
+   "description": "left forearm, palm side (volar), at mid-forearm 0.13 m above the wrist",
+   "usage": "forearm resting on or pressing against a surface or bar",
+   "aliases": [
+    "forearm_underside_l",
+    "forearm_volar_l",
+    "left_forearm_underside",
+    "left_forearm_volar",
+    "left_volar_forearm",
+    "volar_forearm_l"
+   ],
+   "routing": {
+    "limb": "left_arm",
+    "ik_role": "endpoint",
+    "station_m": 0.1341,
+    "distal_joint": "left_wrist"
+   },
+   "patch": {
+    "vertices": [
+     4364,
+     4182,
+     4185,
+     4365,
+     4367,
+     4183,
+     4190,
+     4226,
+     4184,
+     4215,
+     4193,
+     4567,
+     4225,
+     4388,
+     4218,
+     4191,
+     4217,
+     4214
+    ],
+    "faces": [
+     3781,
+     3790,
+     3791,
+     3796,
+     3800,
+     3815,
+     4112,
+     4127,
+     4584,
+     4865,
+     5256,
+     5415,
+     5557,
+     5590,
+     5827,
+     13749,
+     14313,
+     14322,
+     14323,
+     14327,
+     14328,
+     14332,
+     14347,
+     14383,
+     15020,
+     15115,
+     15396,
+     15500,
+     15785,
+     15944,
+     16086,
+     16119,
+     16285,
+     16355
+    ],
+    "template_center": [
+     0.5789577662944794,
+     0.007551962759559198,
+     -0.06746709077722496
+    ],
+    "template_normal": [
+     0.15709743289650566,
+     -0.9817746724962729,
+     0.10695274200395144
+    ],
+    "selection": "18 nearest template vertices after skin-weight, normal and anatomical-side filtering; no scene inputs"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       4364,
+       4185,
+       4182
+      ],
+      "bary": [
+       0.5281069539605658,
+       0.42577387656791793,
+       0.0461191694715162
+      ],
+      "offset_m": 0.005792118205498343,
+      "patch_dist_m": 0.010345655458805303,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "left_forearm"
+     }
+    ],
+    "template_points": [
+     [
+      0.546995,
+      0.003336,
+      -0.061726
+     ]
+    ],
+    "outward_normals": [
+     [
+      0.11736,
+      -0.97734,
+      0.17618
+     ]
+    ],
+    "signed_distance_template_m": [
+     0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "right_forearm": {
+   "id": "right_forearm",
+   "side": "right",
+   "part": "forearm",
+   "description": "right forearm, palm side (volar), at mid-forearm 0.13 m above the wrist",
+   "usage": "forearm resting on or pressing against a surface or bar",
+   "aliases": [
+    "forearm_underside_r",
+    "forearm_volar_r",
+    "right_forearm_underside",
+    "right_forearm_volar",
+    "right_volar_forearm",
+    "volar_forearm_r"
+   ],
+   "routing": {
+    "limb": "right_arm",
+    "ik_role": "endpoint",
+    "station_m": 0.1295,
+    "distal_joint": "right_wrist"
+   },
+   "patch": {
+    "vertices": [
+     6926,
+     6929,
+     6928,
+     6927,
+     7100,
+     7101,
+     6962,
+     6970,
+     6961,
+     7303,
+     6934,
+     7103,
+     6969,
+     6959,
+     6960,
+     7124,
+     6937,
+     6958
+    ],
+    "faces": [
+     6391,
+     6393,
+     6399,
+     6400,
+     6402,
+     6460,
+     6462,
+     6489,
+     6511,
+     7575,
+     7576,
+     7582,
+     7587,
+     7590,
+     7592,
+     7593,
+     7598,
+     7602,
+     7603,
+     7607,
+     16919,
+     16928,
+     16988,
+     17017,
+     17186,
+     17190,
+     18099,
+     18106,
+     18111,
+     18114,
+     18116,
+     18117,
+     18122,
+     18127
+    ],
+    "template_center": [
+     -0.5816329518953959,
+     0.008079698559918648,
+     -0.06427015529738532
+    ],
+    "template_normal": [
+     -0.15881391238456755,
+     -0.9643651754428554,
+     0.2116080093620695
+    ],
+    "selection": "18 nearest template vertices after skin-weight, normal and anatomical-side filtering; no scene inputs"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       7100,
+       6926,
+       6929
+      ],
+      "bary": [
+       0.2647946869674481,
+       0.19593669760563343,
+       0.5392686154269185
+      ],
+      "offset_m": 0.005428226597862446,
+      "patch_dist_m": 0.009613728706806378,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "right_forearm"
+     }
+    ],
+    "template_points": [
+     [
+      -0.549365,
+      0.004244,
+      -0.058246
+     ]
+    ],
+    "outward_normals": [
+     [
+      -0.11739,
+      -0.97735,
+      0.17609
+     ]
+    ],
+    "signed_distance_template_m": [
+     0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "left_achilles": {
+   "id": "left_achilles",
+   "side": "left",
+   "part": "achilles",
+   "description": "back of the left heel and Achilles tendon: posterior distal lower leg just above the heel bone, 0.04 m above the ankle joint; faces BACKWARD",
+   "usage": "back of the lower leg / heel resting on or pressing against a surface behind it (a surface or bar behind the ankles); NOT the calf muscle (mid-shank) and NOT the plantar heel",
+   "aliases": [
+    "achilles_posterior_l",
+    "left_achilles_posterior",
+    "left_posterior_heel",
+    "posterior_heel_l"
+   ],
+   "routing": {
+    "limb": "left_leg",
+    "ik_role": "endpoint",
+    "station_m": 0.0376,
+    "distal_joint": "left_ankle"
+   },
+   "patch": {
+    "vertices": [
+     5748,
+     5754,
+     5757,
+     5735,
+     5756,
+     5736,
+     8895,
+     5884,
+     5733,
+     5732,
+     5759,
+     5760,
+     5885,
+     5734,
+     5883,
+     5737,
+     8852,
+     5738
+    ],
+    "faces": [
+     4249,
+     4254,
+     4417,
+     4458,
+     4561,
+     4595,
+     4867,
+     4868,
+     4967,
+     5206,
+     5315,
+     5316,
+     5348,
+     5373,
+     5865,
+     14779,
+     14780,
+     14785,
+     14939,
+     14949,
+     14989,
+     15092,
+     15126,
+     15398,
+     15399,
+     15498,
+     15735,
+     15844,
+     15873,
+     15877,
+     15884,
+     15902,
+     15922,
+     16095
+    ],
+    "template_center": [
+     0.10141628111402194,
+     -1.240551835960812,
+     -0.09319283316532771
+    ],
+    "template_normal": [
+     0.2372738868612275,
+     0.013240908366190527,
+     -0.9713525523513096
+    ],
+    "selection": "18 nearest template vertices after skin-weight, normal and anatomical-side filtering; no scene inputs"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       5756,
+       5757,
+       5735
+      ],
+      "bary": [
+       0.35574494311166227,
+       0.11885191170567026,
+       0.5254031451826675
+      ],
+      "offset_m": 0.0017456042792541363,
+      "patch_dist_m": 0.014509758217135045,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "left_achilles"
+     }
+    ],
+    "template_points": [
+     [
+      0.101318,
+      -1.188736,
+      -0.098496
+     ]
+    ],
+    "outward_normals": [
+     [
+      0.74019,
+      -0.03441,
+      -0.67151
+     ]
+    ],
+    "signed_distance_template_m": [
+     0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "right_achilles": {
+   "id": "right_achilles",
+   "side": "right",
+   "part": "achilles",
+   "description": "back of the right heel and Achilles tendon: posterior distal lower leg just above the heel bone, 0.03 m above the ankle joint; faces BACKWARD",
+   "usage": "back of the lower leg / heel resting on or pressing against a surface behind it (a surface or bar behind the ankles); NOT the calf muscle (mid-shank) and NOT the plantar heel",
+   "aliases": [
+    "achilles_posterior_r",
+    "posterior_heel_r",
+    "right_achilles_posterior",
+    "right_posterior_heel"
+   ],
+   "routing": {
+    "limb": "right_leg",
+    "ik_role": "endpoint",
+    "station_m": 0.0314,
+    "distal_joint": "right_ankle"
+   },
+   "patch": {
+    "vertices": [
+     8451,
+     8448,
+     8442,
+     8450,
+     8429,
+     8430,
+     8578,
+     8683,
+     8454,
+     8579,
+     8453,
+     8577,
+     8426,
+     8427,
+     8428,
+     8640,
+     8641,
+     8638
+    ],
+    "faces": [
+     8075,
+     8076,
+     8082,
+     8086,
+     8087,
+     8091,
+     8197,
+     8203,
+     8212,
+     8213,
+     8290,
+     8291,
+     8292,
+     8293,
+     8347,
+     8545,
+     8547,
+     8549,
+     18599,
+     18605,
+     18608,
+     18609,
+     18614,
+     18720,
+     18736,
+     18773,
+     18774,
+     18814,
+     18815,
+     18816,
+     18869,
+     18870,
+     19067,
+     19071
+    ],
+    "template_center": [
+     -0.0984789671169387,
+     -1.2521710395812988,
+     -0.09459006620777978
+    ],
+    "template_normal": [
+     -0.15131191018811954,
+     0.0737057924175252,
+     -0.9857343262762676
+    ],
+    "selection": "18 nearest template vertices after skin-weight, normal and anatomical-side filtering; no scene inputs"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       8450,
+       8429,
+       8451
+      ],
+      "bary": [
+       0.17572382341789616,
+       0.14577516825756145,
+       0.6785010083245424
+      ],
+      "offset_m": 0.002929054272086351,
+      "patch_dist_m": 0.005035628671454043,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "right_achilles"
+     }
+    ],
+    "template_points": [
+     [
+      -0.098625,
+      -1.199635,
+      -0.100903
+     ]
+    ],
+    "outward_normals": [
+     [
+      -0.74014,
+      -0.03446,
+      -0.67157
+     ]
+    ],
+    "signed_distance_template_m": [
+     -0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "abdomen": {
+   "id": "abdomen",
+   "side": "midline",
+   "part": "abdomen",
+   "description": "abdomen: anterior trunk skin around the navel, below the ribs and above the pubic bone",
+   "usage": "lying face down on the belly, leaning the abdomen over an edge or surface",
+   "aliases": [
+    "anterior_abdomen",
+    "belly",
+    "stomach"
+   ],
+   "routing": {
+    "limb": "pelvis",
+    "ik_role": "pelvis",
+    "station_m": null,
+    "distal_joint": null
+   },
+   "patch": {
+    "vertices": [
+     5940,
+     5943,
+     5939,
+     7136,
+     4400,
+     5948,
+     6714,
+     3966,
+     6715,
+     3967,
+     6718,
+     3970,
+     6713,
+     3965,
+     6716,
+     3968,
+     4292,
+     3852
+    ],
+    "faces": [
+     3200,
+     4401,
+     4491,
+     5236,
+     5419,
+     5421,
+     5426,
+     5482,
+     5870,
+     6228,
+     6516,
+     8043,
+     8707,
+     8711,
+     8715,
+     8728,
+     8729,
+     14762,
+     15022,
+     15765,
+     15948,
+     15950,
+     15955,
+     16011,
+     16398,
+     16756,
+     16888,
+     17044,
+     18563,
+     19229,
+     19233,
+     19237,
+     19250,
+     19251
+    ],
+    "template_center": [
+     2.197240203511481e-06,
+     -0.2620115702350934,
+     0.14788038614723417
+    ],
+    "template_normal": [
+     -3.4792922637958377e-06,
+     -0.0026496907969962968,
+     0.9999964895571258
+    ],
+    "selection": "18 nearest template vertices after skin-weight, normal and anatomical-side filtering; no scene inputs"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       4400,
+       5943,
+       5940
+      ],
+      "bary": [
+       9.70624156912403e-06,
+       0.8738886253962762,
+       0.12610166836215467
+      ],
+      "offset_m": 0.00027449305380793245,
+      "patch_dist_m": 0.002111857959665387,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "abdomen"
+     }
+    ],
+    "template_points": [
+     [
+      1e-06,
+      -0.249919,
+      0.138988
+     ]
+    ],
+    "outward_normals": [
+     [
+      -0.26804,
+      -0.18248,
+      0.94597
+     ]
+    ],
+    "signed_distance_template_m": [
+     0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  },
+  "lower_back": {
+   "id": "lower_back",
+   "side": "midline",
+   "part": "lower_back",
+   "description": "lower back: posterior trunk skin over the lumbar spine, above the buttocks",
+   "usage": "lower back against a surface behind it (leaning or lying)",
+   "aliases": [
+    "lumbar",
+    "lumbar_back"
+   ],
+   "routing": {
+    "limb": "pelvis",
+    "ik_role": "pelvis",
+    "station_m": null,
+    "distal_joint": null
+   },
+   "patch": {
+    "vertices": [
+     5494,
+     5941,
+     8224,
+     5502,
+     8324,
+     5630,
+     5493,
+     7138,
+     4402,
+     8325,
+     8223,
+     5631,
+     5498,
+     5495,
+     8323,
+     5629,
+     6636,
+     3886
+    ],
+    "faces": [
+     3982,
+     3987,
+     4076,
+     4608,
+     4824,
+     5121,
+     5389,
+     5425,
+     5532,
+     7689,
+     7859,
+     7860,
+     7861,
+     7931,
+     8048,
+     8708,
+     8709,
+     14519,
+     14608,
+     14723,
+     14759,
+     15139,
+     15355,
+     15918,
+     16061,
+     18213,
+     18383,
+     18384,
+     18385,
+     18387,
+     18457,
+     19230,
+     19231,
+     19247
+    ],
+    "template_center": [
+     -1.2951307692472053e-06,
+     -0.2472009989950392,
+     -0.10290227540665203
+    ],
+    "template_normal": [
+     1.7810664070094684e-05,
+     -0.007978232516826314,
+     -0.9999681732378726
+    ],
+    "selection": "18 nearest template vertices after skin-weight, normal and anatomical-side filtering; no scene inputs"
+   },
+   "contact_point": {
+    "mode": "surface",
+    "skin_points": [
+     {
+      "face": [
+       5630,
+       5494,
+       5941
+      ],
+      "bary": [
+       1.565411835935393e-05,
+       0.3828475699839772,
+       0.6171367758976635
+      ],
+      "offset_m": -0.0073982347084122465,
+      "patch_dist_m": 0.01013322420298118,
+      "method": "template patch centroid cast along the template outward normal onto the skin (nearest hit)",
+      "part": "lower_back"
+     }
+    ],
+    "template_points": [
+     [
+      1e-06,
+      -0.231463,
+      -0.089777
+     ]
+    ],
+    "outward_normals": [
+     [
+      -0.26852,
+      0.08266,
+      -0.95972
+     ]
+    ],
+    "signed_distance_template_m": [
+     -0.0
+    ],
+    "method": "template patch centroid cast along the patch outward normal onto the skin (align3d/contact_points.anchor)"
+   }
+  }
+ }
+}
